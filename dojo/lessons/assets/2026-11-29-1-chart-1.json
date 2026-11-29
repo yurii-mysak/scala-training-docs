@@ -1,0 +1,24 @@
+{
+  "type": "bar",
+  "title": "A shared reference is one word; a slice is two (lab step 5)",
+  "x_label": "handle type",
+  "y_label": "size_of, bytes (x86-64)",
+  "categories": [
+    "String (owner)",
+    "&String (thin ref)",
+    "&str (slice)",
+    "&[i32] (slice)"
+  ],
+  "series": [
+    {
+      "name": "size_of",
+      "y": [
+        24,
+        8,
+        16,
+        16
+      ]
+    }
+  ],
+  "value_fmt": "%g"
+}

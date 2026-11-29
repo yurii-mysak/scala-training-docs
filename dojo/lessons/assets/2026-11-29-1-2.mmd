@@ -1,0 +1,20 @@
+flowchart TD
+  subgraph OWN["owned - String, the owner"]
+    A1["ptr to byte 0"]
+    A2["len = 19"]
+    A3["capacity = 19"]
+  end
+  subgraph BUF["heap buffer, 19 bytes"]
+    B0["bytes 0..6 borrow"]
+    B1["byte 6 space"]
+    B2["bytes 7..14 checker"]
+    B3["byte 14 space"]
+    B4["bytes 15..19 wins"]
+  end
+  subgraph SL["second - &str, a borrowed view"]
+    C1["ptr to byte 7"]
+    C2["len = 7"]
+  end
+  A1 --> B0
+  B0 --> B1 --> B2 --> B3 --> B4
+  C1 --> B2

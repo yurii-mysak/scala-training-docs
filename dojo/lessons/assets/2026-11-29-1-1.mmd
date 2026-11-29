@@ -1,0 +1,12 @@
+gantt
+    title Who may touch s3, and when
+    dateFormat HH:mm
+    axisFormat %M
+    section owner
+    s3 owns the buffer :done, own, 00:00, 00:10
+    section shared borrows
+    r1 shared borrow :active, r1, 00:01, 00:04
+    r2 shared borrow :active, r2, 00:02, 00:04
+    section exclusive borrow
+    mut borrow here is E0502 :crit, bad, 00:03, 00:04
+    r3 exclusive borrow :active, r3, 00:05, 00:09

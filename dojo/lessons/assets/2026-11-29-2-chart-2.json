@@ -1,0 +1,9 @@
+{
+  "type": "line",
+  "title": "Match rate on real inputs: about 24%, then about 6.5%, then 99.6%",
+  "x_label": "2026 (the three points the post states)",
+  "y_label": "% of production inputs matching the Python API",
+  "series": [
+    {"name": "input match rate (approximate)", "x": ["late April", "early May", "August"], "y": [24.0, 6.5, 99.6]}
+  ]
+}

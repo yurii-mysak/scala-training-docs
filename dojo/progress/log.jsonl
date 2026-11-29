@@ -154,3 +154,5 @@
 {"ts": "2026-11-28T06:54:08Z", "event": "sent", "lesson": "2026-11-28-1", "by": "job", "note": "core · fp-scala-08"}
 {"ts": "2026-11-28T06:56:16Z", "event": "sent", "lesson": "2026-11-28-2", "by": "job", "note": "fresh · ai-ml"}
 {"ts": "2026-11-28T07:18:45Z", "event": "sent", "lesson": null, "by": "job", "note": "day 44: 2026-11-28-1, 2026-11-28-2"}
+{"ts": "2026-11-29T06:54:03Z", "event": "sent", "lesson": "2026-11-29-1", "by": "job", "note": "core · rust-03"}
+{"ts": "2026-11-29T07:01:46Z", "event": "sent", "lesson": "2026-11-29-2", "by": "job", "note": "fresh · ai-ml"}

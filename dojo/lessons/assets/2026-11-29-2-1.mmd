@@ -1,0 +1,11 @@
+flowchart TD
+  R["production request"] --> P["Python API (oracle)"]
+  P --> M["model runs ONCE (billing counts it once)"]
+  M --> O["recorded model output"]
+  O --> N["Rust path replays the same output"]
+  P --> C["compare by SHAPE: step, field, first differing byte, lengths"]
+  N --> C
+  C --> F["fingerprint: group identical shapes"]
+  F --> A["alert only on a NEW fingerprint"]
+  A --> L["agent loop: fix, verify, merge"]
+  L --> N

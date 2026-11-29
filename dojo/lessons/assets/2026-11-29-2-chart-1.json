@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Green suite, red traffic: pass rate stays 100%, match rate goes 53.3 -> 76.7 -> 100",
+  "x_label": "same 8 tests and the same 300 replayed requests, three implementations",
+  "y_label": "% passing / matching",
+  "categories": ["v1\ntests", "v1\ntraffic", "v2\ntests", "v2\ntraffic", "v3\ntests", "v3\ntraffic"],
+  "series": [
+    {"y": [100.0, 53.3, 100.0, 76.7, 100.0, 100.0]}
+  ],
+  "value_fmt": "%.1f"
+}

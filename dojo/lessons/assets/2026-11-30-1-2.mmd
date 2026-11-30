@@ -1,0 +1,11 @@
+flowchart LR
+  subgraph PT["PyTorch: three steps per batch"]
+    direction TB
+    P1["optimizer.zero_grad resets stale grads"] --> P2["loss.backward computes grads"]
+    P2 --> P3["optimizer.step applies them"]
+  end
+  subgraph CA["candle: two steps per batch"]
+    direction TB
+    C1["loss.backward returns a new GradStore"] --> C2["optimiser.step consumes it"]
+  end
+  P1 -. "nothing to reset" .-> C1

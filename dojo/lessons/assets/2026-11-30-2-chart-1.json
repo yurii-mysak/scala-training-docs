@@ -1,0 +1,30 @@
+{
+  "type": "bar",
+  "title": "Near-identical raw agreement, kappa 0.19 vs 0.59: only kappa separates the graders",
+  "x_label": "labeller pair, scored against the same 100 human-expert labels",
+  "y_label": "agreement",
+  "categories": [
+    "grader A",
+    "grader B",
+    "human 2 (baseline)"
+  ],
+  "series": [
+    {
+      "name": "raw agreement (po)",
+      "y": [
+        0.93,
+        0.94,
+        0.95
+      ]
+    },
+    {
+      "name": "Cohen's kappa",
+      "y": [
+        0.1898,
+        0.5946,
+        0.5888
+      ]
+    }
+  ],
+  "value_fmt": "%.3f"
+}

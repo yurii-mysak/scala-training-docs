@@ -1,0 +1,30 @@
+{
+  "type": "hbar",
+  "title": "After 200 SGD steps the Vars sit on the true coefficients",
+  "x_label": "value",
+  "y_label": "parameter",
+  "categories": [
+    "fit.weight[0] (x0)",
+    "fit.weight[1] (x1)",
+    "fit.bias"
+  ],
+  "value_fmt": "%.4f",
+  "series": [
+    {
+      "name": "true value used to generate y",
+      "y": [
+        2.0,
+        -3.0,
+        1.0
+      ]
+    },
+    {
+      "name": "recovered by the lab",
+      "y": [
+        2.0008867,
+        -3.005442,
+        0.9887683
+      ]
+    }
+  ]
+}

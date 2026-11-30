@@ -1,0 +1,9 @@
+flowchart TD
+  SH["shuffle row indices into a U32 Tensor"] --> SEL["index_select gathers batch X, y"]
+  SEL --> FW["pred = model.forward on X"]
+  FW --> LS["loss = candle_nn::loss::mse of pred, y"]
+  LS --> BW["loss.backward returns a fresh GradStore"]
+  BW --> OP["optimiser.step overwrites the Vars in the VarMap"]
+  OP --> Q{"batches left?"}
+  Q -- yes --> SEL
+  Q -- no --> EV["eval pass: forward and mse only, no backward, no step"]

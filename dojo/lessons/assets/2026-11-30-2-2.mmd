@@ -1,0 +1,7 @@
+flowchart TD
+  A["a domain expert writes a specification: objectives, tactics, persona, tone"] --> B["the first user turn is fixed"]
+  B --> C["a separate Claude model writes the later user turns, following the spec"]
+  C --> D["the tested model writes the assistant turns"]
+  D --> E["each scenario runs many times with different characteristics"]
+  E --> F["a grader model scores each transcript against the risk rubric"]
+  F --> G["report the share graded appropriate throughout the conversation"]

@@ -1,0 +1,13 @@
+flowchart TD
+  S["Safety first: domain experts plus methods experts; sandboxed runs, no internet"] --> D["1. Design"]
+  D --> D1["observational or causal: vary one variable at a time"]
+  D --> D2["construct validity: is the score the harm you mean?"]
+  D --> D3["generalization: tools, system prompt, surface, languages"]
+  D3 --> R["2. Run"]
+  R --> R1["internal validity: contamination, shortcuts, randomised order"]
+  R --> R2["grader calibration: atomic yes/no criteria, blind human labels"]
+  R --> R3["preregister: metrics, slices, threshold, sample size"]
+  R3 --> P["3. Report"]
+  P --> P1["break results out by category, correct for many comparisons"]
+  P --> P2["report uncertainty around every estimate"]
+  P --> P3["document config, model and grader versions, dates"]

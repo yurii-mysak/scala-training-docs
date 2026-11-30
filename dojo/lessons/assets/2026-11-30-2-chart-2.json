@@ -1,0 +1,13 @@
+{
+  "type": "line",
+  "title": "At n=20 the 95% interval is +/-18.7 points; it takes n=1000 to reach +/-2.8",
+  "x_label": "number of graded items n (log scale)",
+  "y_label": "95% CI half-width, percentage points",
+  "log_x": true,
+  "series": [
+    {"name": "Wilson half-width", "x": [20, 50, 100, 250, 500, 1000, 2500], "y": [18.7, 12.3, 8.8, 5.6, 4.0, 2.8, 1.8]},
+    {"name": "normal approximation", "x": [20, 50, 100, 250, 500, 1000, 2500], "y": [20.1, 12.7, 9.0, 5.7, 4.0, 2.8, 1.8], "style": "dashed"}
+  ],
+  "hline": {"y": 10, "label": "+/-10 pp"},
+  "annotate": [{"x": 100, "y": 8.8, "text": "n=100 floor: +/-8.8 pp", "dx": 20, "dy": 30}]
+}

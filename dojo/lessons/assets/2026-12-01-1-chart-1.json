@@ -1,0 +1,38 @@
+{
+  "type": "bar",
+  "title": "Layered edits 2-3 declarations in place; hexagonal edits one wiring line",
+  "x_label": "change to the car-wash site controller",
+  "y_label": "declarations",
+  "categories": [
+    "swap the member store",
+    "add a mobile way in",
+    "test with no DB or hardware"
+  ],
+  "series": [
+    {
+      "name": "layered: touched in place",
+      "y": [
+        2,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "hexagonal: touched in place",
+      "y": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "hexagonal: new adapters added",
+      "y": [
+        1,
+        1,
+        3
+      ]
+    }
+  ],
+  "value_fmt": "%d"
+}

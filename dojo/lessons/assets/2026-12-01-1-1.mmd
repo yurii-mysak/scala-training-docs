@@ -1,0 +1,5 @@
+flowchart TD
+  P["presentation: POS UI, mobile API"] --> D["domain: membership and wash rules"]
+  D --> DT["data: Postgres, tunnel driver"]
+  P -.->|"trap 1: layer skipping, SQL in the controller"| DT
+  D -.->|"trap 2: domain names PosRequest, dependency points up"| P

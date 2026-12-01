@@ -1,0 +1,14 @@
+flowchart TD
+  R1["user misuse"]
+  R2["model misbehaviour"]
+  R3["external attackers: prompt injection, runtime attacks"]
+  D2["the model: system prompts, classifiers, probes, training changes"]
+  D3["external content: MCP servers, plugins, web results"]
+  D1["the environment: process sandboxes, VMs, filesystem boundaries, egress control"]
+  G["a hard bound on blast radius"]
+  R1 --> D2
+  R2 --> D2
+  R3 --> D3
+  D2 -->|"shapes tendencies, offers no guarantee"| D1
+  D3 -->|"narrowed tool access, e.g. read-only database credentials"| D1
+  D1 --> G

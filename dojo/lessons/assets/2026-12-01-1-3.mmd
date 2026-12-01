@@ -1,0 +1,9 @@
+flowchart TD
+  subgraph C4["frameworks and drivers: Postgres, HTTP server, PLC driver, UI toolkit"]
+    subgraph C3["interface adapters: controllers, presenters, gateways"]
+      subgraph C2["use cases: start a wash for a member"]
+        C1["entities: Member, WashProgramme, the rules"]
+      end
+    end
+  end
+  R["the dependency rule: source dependencies point only inward"] --> C1

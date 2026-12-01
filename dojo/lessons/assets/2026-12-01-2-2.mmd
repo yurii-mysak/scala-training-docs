@@ -1,0 +1,17 @@
+flowchart TD
+  subgraph P1["Pattern 1 · ephemeral container · claude.ai code execution"]
+    A1["gVisor container on isolated infrastructure"]
+    A2["per-session filesystem; your machine is unreachable"]
+    A1 --> A2
+  end
+  subgraph P2["Pattern 2 · human-in-the-loop sandbox · Claude Code"]
+    B1["Seatbelt on macOS, bubblewrap on Linux"]
+    B2["reads allowed; writes inside the workspace; network denied by default"]
+    B1 --> B2
+  end
+  subgraph P3["Pattern 3 · local VM · Claude Cowork"]
+    C1["own kernel, own filesystem, own process table"]
+    C2["only the chosen workspace and .claude are mounted"]
+    C1 --> C2
+  end
+  P1 --> P2 --> P3

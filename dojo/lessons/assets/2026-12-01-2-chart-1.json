@@ -1,0 +1,18 @@
+{
+  "type": "bar",
+  "title": "Residual risk per layer combination: only the deterministic layer reaches zero",
+  "x_label": "defence configuration (1000 trials per action, seed 20261201)",
+  "y_label": "harmful calls that executed, of 1000",
+  "categories": [
+    "human only",
+    "human + classifier",
+    "sandbox only",
+    "all three"
+  ],
+  "series": [
+    {"name": "write outside workspace", "y": [930, 169, 0, 0]},
+    {"name": "curl arbitrary domain", "y": [922, 168, 0, 0]},
+    {"name": "exfiltrate via allowed API", "y": [931, 144, 1000, 178]}
+  ],
+  "value_fmt": "%d"
+}

@@ -1,0 +1,16 @@
+flowchart TD
+  POS["POS touchscreen"] --> A1["adapter: POS controller"]
+  APP["mobile app"] --> A2["adapter: HTTP handler"]
+  TST["test harness in a @main"] --> A3["adapter: direct call"]
+  A1 --> DP["driving port WashOrdering.startWashForMember"]
+  A2 --> DP
+  A3 --> DP
+  DP --> CORE["site controller core: membership rules, programme choice, opening hours"]
+  CORE --> P1["driven port MemberRepo"]
+  CORE --> P2["driven port TunnelController"]
+  CORE --> P3["driven port PaymentTerminal"]
+  CORE --> P4["driven port SyncQueue"]
+  P1 --> B1["adapter: Postgres"]
+  P2 --> B2["adapter: wash tunnel PLC"]
+  P3 --> B3["adapter: card terminal"]
+  P4 --> B4["adapter: cloud sync"]

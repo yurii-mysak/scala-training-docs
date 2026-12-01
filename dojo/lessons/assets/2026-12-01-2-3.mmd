@@ -1,0 +1,14 @@
+flowchart TD
+  K["host keychain: your credentials, never mounted into the guest"]
+  H["host: the agent loop and local MCP servers, after the host-mode change"]
+  M["mounts: the chosen workspace and .claude, read-only, read-write or read-write-no-delete"]
+  V["guest VM: own kernel, own filesystem, own process table"]
+  P["in-VM egress proxy"]
+  A["api.anthropic.com"]
+  D["dropped"]
+  K -.-> H
+  H --> V
+  M --> V
+  V -->|"every outbound request"| P
+  P -->|"carries this VM's scoped session token"| A
+  P -->|"no token, or any other destination"| D

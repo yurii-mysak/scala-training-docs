@@ -1,0 +1,17 @@
+flowchart TD
+  S["create database request"]
+  I["insert the database row in Postgres"]
+  O["initialize the Durable Object, store its ID on the row"]
+  R{"retry loop around steps 5-7"}
+  KV["update Workers KV: best-effort, may fail"]
+  H["every 30s plus per-database jitter: the DO heartbeats the control plane"]
+  L["the DO receives the latest database state"]
+  X["no row for me in Postgres: orphan, clean myself up"]
+  S --> I
+  I --> O
+  O --> R
+  R -- "any step failed" --> I
+  R -- "all steps succeeded" --> KV
+  O --> H
+  H --> L
+  L -- "row missing" --> X

@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "day": 47,
+  "day": 48,
   "credits": {
-    "ai-ml": -5,
-    "fp-scala": 3,
-    "ddia": 6,
-    "architecture": -10,
-    "networking": 8,
-    "rust": -5,
-    "claude-academy": 6
+    "ai-ml": 0,
+    "fp-scala": 6,
+    "ddia": 9,
+    "architecture": -8,
+    "networking": -8,
+    "rust": -4,
+    "claude-academy": 8
   },
   "next_rung": {
     "ai-ml": 14,
     "fp-scala": 8,
     "ddia": 8,
     "architecture": 6,
-    "networking": 5,
+    "networking": 6,
     "rust": 3,
     "claude-academy": 5
   },
-  "lessons_sent": 94,
+  "lessons_sent": 96,
   "lessons_passed": 11,
   "open": [
     "2026-10-11-2",
@@ -104,18 +104,20 @@
     "2026-11-30-1",
     "2026-11-30-2",
     "2026-12-01-1",
-    "2026-12-01-2"
+    "2026-12-01-2",
+    "2026-12-02-1",
+    "2026-12-02-2"
   ],
   "last_run_at": "2026-12-01T07:20:31Z",
   "last_fresh_domains": [
-    "ai-ml",
     "networking",
     "networking",
     "architecture",
     "ai-ml",
     "ai-ml",
     "ai-ml",
-    "ai-ml"
+    "ai-ml",
+    "architecture"
   ],
   "trigger_id": "trig_011DeXPBJ6EdXFc3orcBxeSd",
   "reminder_trigger_id": "trig_015yUreb23kdT2rv2bG7vLhT",

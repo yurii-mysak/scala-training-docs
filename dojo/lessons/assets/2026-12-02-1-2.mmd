@@ -1,0 +1,7 @@
+flowchart TD
+  F["HTTP/2 frame: 9-octet header, then payload"] --> L["Length, 24 bits"]
+  L --> T["Type, 8 bits"]
+  T --> FL["Flags, 8 bits"]
+  FL --> R["R, 1 reserved bit"]
+  R --> S["Stream Identifier, 31 bits"]
+  S --> P["Frame Payload, Length octets"]

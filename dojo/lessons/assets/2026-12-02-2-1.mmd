@@ -1,0 +1,25 @@
+flowchart TD
+  C["client: a SQL query over HTTP"]
+  E["Edge API Worker: authenticate, authorize, rate-limit, validate"]
+  K["Workers KV: D1 UUID to database metadata"]
+  Y["Eyeball Worker: proxy to the owning Durable Object"]
+  D["D1 Durable Object: one SQLite database, executes the SQL"]
+  C --> E
+  E --> K
+  K -- "metadata, replicated to every edge" --> E
+  E --> Y
+  Y --> D
+  D -- "result" --> Y
+  Y -- "result" --> E
+  E -- "response" --> C
+  subgraph CP["control plane, deliberately off this path"]
+    P["Postgres: transactional metadata"]
+    Q["internal queue: usage deltas"]
+    H["ClickHouse: analytics and billing truth"]
+    S["scheduled jobs"]
+  end
+  D -. "usage, aggregated per edge server" .-> Q
+  Q -. "batched writes" .-> P
+  P -. "periodic snapshot" .-> H
+  S -. "runs every second" .-> P
+  D -. "heartbeat, every 30s plus jitter" .-> P

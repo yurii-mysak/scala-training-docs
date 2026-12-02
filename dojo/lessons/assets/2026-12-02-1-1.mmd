@@ -1,0 +1,9 @@
+flowchart TD
+  A["HTTP/1.1: 6 TCP connections"] --> A1["conn 1: GET /a, wait, 200 /a"]
+  A --> A2["conn 2: GET /b, wait, 200 /b"]
+  A --> A3["conn 3: GET /c, wait, 200 /c"]
+  A3 --> AL["segment lost on conn 3: only conn 3 stalls"]
+  B["HTTP/2: 1 TCP connection"] --> B1["HEADERS s1, s3, s5 sent together"]
+  B1 --> B2["DATA s1, s5, s3, s1 interleaved"]
+  B2 --> BL["segment lost: TCP holds the byte stream"]
+  BL --> BS["streams 1, 3 and 5 all wait"]

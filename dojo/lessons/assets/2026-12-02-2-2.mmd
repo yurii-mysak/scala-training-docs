@@ -1,0 +1,15 @@
+flowchart TD
+  U["non-query request: create, delete, list a database"]
+  A["control plane"]
+  P["Postgres: one row per database, with its initialized Durable Object ID"]
+  KV["Workers KV: globally replicated routing data, durable, read by all D1 Workers"]
+  CH["ClickHouse: analytics, source of truth for storage-usage billing"]
+  HY["Hyperdrive: cached reads of the Postgres read replicas"]
+  EW["Edge API Worker, at the edge"]
+  U --> A
+  A -- "transactional write" --> P
+  A -. "best-effort write" .-> KV
+  P -. "periodic snapshot" .-> CH
+  P --> HY
+  HY -- "cache TTL of a few seconds" --> EW
+  KV -- "the only lookup a query needs" --> EW

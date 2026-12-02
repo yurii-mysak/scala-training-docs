@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "One lost TCP segment stalls 4 of 24 streams on six connections, all 24 on one",
+  "x_label": "transport layout for the same 24 requests",
+  "y_label": "streams stalled for one RTT",
+  "categories": ["HTTP/1.1: 6 connections", "HTTP/2: 1 connection"],
+  "series": [
+    {"name": "streams stalled by one lost segment (of 24)", "y": [4, 24]}
+  ],
+  "value_fmt": "%d"
+}

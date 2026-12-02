@@ -1,0 +1,12 @@
+{
+  "type": "line",
+  "title": "Account total: scan reads a row per database, pre-aggregated reads one",
+  "x_label": "databases on the account (N)",
+  "y_label": "rows read by one total query",
+  "log_x": true,
+  "log_y": true,
+  "series": [
+    {"name": "SUM over every database row", "x": [10, 100, 1000, 10000], "y": [10, 100, 1000, 10000]},
+    {"name": "one pre-aggregated account row", "x": [10, 100, 1000, 10000], "y": [1, 1, 1, 1]}
+  ]
+}

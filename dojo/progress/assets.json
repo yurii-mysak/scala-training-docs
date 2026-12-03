@@ -682,5 +682,17 @@
   "2026-12-02-2-chart-1.png": {
     "url": "/_blob/bc3d07d10cf88e4c0ea96b8cad21fba7",
     "sha256": "7f342be12183c115e314160798986667d44a421ee6f8f2552926c7a89b478e95"
+  },
+  "2026-12-03-1-chart-1.png": {
+    "url": "/_blob/d29aef15a64832d4184c8b164390726b",
+    "sha256": "2ab1e0dd6b446186e86b04cf97baff7b98a64cabe6f16096d3ad5815c4aa8466"
+  },
+  "2026-12-03-2-chart-1.png": {
+    "url": "/_blob/290f86ce0cf13b625471361ab60eb2bd",
+    "sha256": "39470c6c306618839528c9736107d9b57b342599aa974935814dbe9810a7aa17"
+  },
+  "2026-12-03-2-chart-2.png": {
+    "url": "/_blob/4baf644e1ebf7356aa9568bc101724c6",
+    "sha256": "0d4185069ab6d1e2c76c0a3875c85b4baad060ce6385a7d53aab3732837d7688"
   }
 }

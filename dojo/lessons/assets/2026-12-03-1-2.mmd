@@ -1,0 +1,6 @@
+flowchart TD
+    S["1. consistent snapshot of the leader"] --> P["2. snapshot carries its exact log position"]
+    P --> C["3. copy the snapshot to the new node"]
+    C --> R["4. new node asks for all changes after that position"]
+    R --> B["5. replay the backlog, now caught up"]
+    B --> ST["6. steady state: stream changes as they are produced"]

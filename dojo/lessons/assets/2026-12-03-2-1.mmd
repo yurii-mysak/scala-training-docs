@@ -1,0 +1,13 @@
+flowchart TD
+  T["trajectory: an append-only log of events, tagged 1..n"]
+  W{"context budget reached?"}
+  T --> W
+  W -- "no" --> A["append the next tool call and response; prefill only the new tokens"]
+  A --> T
+  W -- "yes, the harness decides" --> H["harness-driven: summarise the whole history"]
+  W -- "yes, the model decides" --> M["model-driven: collapse a chosen range, keep a verbatim tail"]
+  H --> HC["the prefix is rewritten at position 1: every cache entry after the system prompt dies"]
+  M --> MC["the edit is in the middle: the prefix before it survives, the tail does not"]
+  MC --> K["KV cache editing: re-attach the tail's keys and values at their new positions"]
+  HC --> R["re-prefill the rebuilt context, and pay a summariser pass over the old one"]
+  K --> R2["re-prefill the summary tokens only"]

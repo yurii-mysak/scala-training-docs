@@ -1,0 +1,19 @@
+sequenceDiagram
+    participant C as Client
+    participant L as Leader
+    participant F as Follower
+    participant K as Cache
+    C->>L: writes with ids 1..970
+    L->>F: replicate 1..970
+    L-->>C: ack
+    C->>L: writes with ids 971..1000
+    L-->>C: ack, async so not replicated yet
+    C->>K: cache entries keyed on ids up to 1000
+    Note over L: leader crashes, 30 writes exist only on its disk
+    F->>F: promoted, highest id it knows is 970
+    C->>F: five new writes
+    F-->>C: issues ids 971..975 a second time
+    Note over F,K: cached keys now resolve to different rows
+    Note over L: old leader returns, still believes it leads
+    C->>L: write accepted here too
+    Note over L,F: split brain, two leaders, conflicting ids

@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "At a 32K budget, letting the model compact beats letting the harness do it",
+  "x_label": "model and context budget, as reported in the technical report",
+  "y_label": "benchmark score (%)",
+  "categories": ["GPT-6.1 Sol @ 32K\nOfficeQA Pro v2", "Kimi K3 @ 32K"],
+  "series": [
+    {"name": "harness-driven", "y": [21, 41]},
+    {"name": "model-driven", "y": [56, 43]}
+  ],
+  "value_fmt": "%g%%"
+}

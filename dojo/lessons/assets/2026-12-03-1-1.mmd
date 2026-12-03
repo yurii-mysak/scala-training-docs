@@ -1,0 +1,7 @@
+flowchart TD
+    C["client write"] --> L["leader: the only replica that accepts writes"]
+    L --> LS["leader's local storage"]
+    L -->|"replication log, applied in the leader's order"| F1["follower 1, read-only"]
+    L -->|"replication log, applied in the leader's order"| F2["follower 2, read-only"]
+    F1 --> R1["client read, possibly stale"]
+    F2 --> R2["client read, possibly stale"]

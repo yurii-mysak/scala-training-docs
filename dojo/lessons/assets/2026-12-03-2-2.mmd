@@ -1,0 +1,12 @@
+flowchart TD
+  B["cache before: system prompt, then events 3..19, keys and values at positions 0..N"]
+  O["collapse from tag 3 to tag 17, replaced by one summary"]
+  B --> O
+  O --> S["summary tokens: no cache entry yet, must be prefilled"]
+  O --> U["events 18 and 19: identical tokens, but their positions shift left"]
+  O --> A["archive keyed by the original tags: events 3..17, fetchable on demand"]
+  U --> X["naive prefix matching: discard them and re-prefill"]
+  U --> Y["KV cache editing: keep their keys and values, re-index to the new positions"]
+  S --> N["cache after: system prompt, summary, events 18..19"]
+  Y --> N
+  X --> N

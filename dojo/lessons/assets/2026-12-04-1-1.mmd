@@ -1,0 +1,6 @@
+flowchart TD
+  S0["start state s0"] --> A1["action a: run(s0) gives (a, s1)"]
+  A1 --> F["flatMap: f(a) picks the next action"]
+  F --> A2["action b: run(s1) gives (b, s2)"]
+  A2 --> OUT["the combined action returns (f(a, b), s2)"]
+  OUT -.->|"run it again from s0: same result, s0 unchanged"| S0

@@ -1,0 +1,8 @@
+flowchart TD
+  A["parser: source text to untyped trees"] --> B["typer: untyped trees become typed trees"]
+  B --> C["posttyper: checks that need a fully typed program"]
+  C --> D["coverage: rewrite the typed tree, insert probes"]
+  D --> E["pickler and inlining: TASTy, inline expansion"]
+  E --> F["transform phases: pattern matcher, refchecks, capture calculus"]
+  F --> G["erasure: only types the JVM understands"]
+  G --> H["backend: JVM classfiles"]

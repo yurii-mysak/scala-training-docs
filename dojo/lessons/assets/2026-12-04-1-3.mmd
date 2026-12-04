@@ -1,0 +1,10 @@
+flowchart TD
+  L["Locked, candies c, coins k"]
+  U["Unlocked, candies c, coins k"]
+  I["No change: update returns the same Machine"]
+  L -->|"Coin, and c > 0: coins become k + 1"| U
+  U -->|"Turn: candies become c - 1"| L
+  L -->|"Turn"| I
+  U -->|"Coin"| I
+  L -->|"any input once c = 0"| I
+  U -->|"any input once c = 0"| I

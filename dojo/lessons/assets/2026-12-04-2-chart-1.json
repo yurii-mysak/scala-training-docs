@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Naive instrumentation records f on all 10 calls; f ran on 6",
+  "x_label": "measured over the lab's 10 calls to f(g())",
+  "y_label": "calls (out of 10)",
+  "categories": ["f recorded\nas hit", "f actually\nran", "false hits\nrecorded for f", "probe order !=\nreal order"],
+  "series": [
+    {"name": "naive probe placement", "y": [10, 6, 4, 10]},
+    {"name": "argument lifted to a val", "y": [6, 6, 0, 0]}
+  ],
+  "value_fmt": "%g"
+}

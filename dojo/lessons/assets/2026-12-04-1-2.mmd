@@ -1,0 +1,8 @@
+flowchart TD
+  T["State[S, A] = S => (A, S)"] --> P["primitives: unit(a), flatMap(f), get, set"]
+  P --> D1["map(f) = flatMap(a => unit(f(a)))"]
+  P --> D2["map2(sb)(f) = for a <- this; b <- sb yield f(a, b)"]
+  P --> D3["modify(f) = for s <- get; _ <- set(f(s)) yield ()"]
+  D2 --> D4["sequence(actions) = foldRight(unit(Nil))(_.map2(_)(_ :: _))"]
+  D4 --> D5["traverse(as)(f) = foldRight over as, same fold"]
+  D3 --> D6["simulateMachine = traverse(inputs)(modify) then get"]

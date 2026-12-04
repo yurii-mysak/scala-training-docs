@@ -1,0 +1,7 @@
+flowchart TD
+  S["source expression f of g of nothing"] --> N["naive: probe f, then evaluate the argument"]
+  S --> L["lifted: probe g, bind the value, probe f"]
+  N --> N1["case 1, argument throws: f recorded, f never ran"]
+  N1 --> N2["case 2, argument returns: probes f then g, real g then f"]
+  L --> L1["case 1, argument throws: only g recorded, the truth"]
+  L1 --> L2["case 2, argument returns: probes g then f, matches reality"]

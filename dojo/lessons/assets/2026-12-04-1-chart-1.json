@@ -1,0 +1,67 @@
+{
+  "type": "line",
+  "title": "Four Coin/Turn pairs: coins climb 10 to 14, candies fall 5 to 1",
+  "x_label": "input number (0 = start, 1..8 = Coin, Turn, Coin, Turn, Coin, Turn, Coin, Turn)",
+  "y_label": "count held by the machine",
+  "series": [
+    {
+      "name": "coins",
+      "x": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "y": [
+        10,
+        11,
+        11,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14
+      ]
+    },
+    {
+      "name": "candies",
+      "x": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "y": [
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        1
+      ]
+    }
+  ],
+  "annotate": [
+    {
+      "x": 8,
+      "y": 14,
+      "text": "simulateMachine returns (14, 1)",
+      "dx": -180,
+      "dy": -55
+    }
+  ]
+}

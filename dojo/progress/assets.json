@@ -694,5 +694,13 @@
   "2026-12-03-2-chart-2.png": {
     "url": "/_blob/4baf644e1ebf7356aa9568bc101724c6",
     "sha256": "0d4185069ab6d1e2c76c0a3875c85b4baad060ce6385a7d53aab3732837d7688"
+  },
+  "2026-12-04-1-chart-1.png": {
+    "url": "/_blob/dd4073096bf5d8be1de251c4464119a2",
+    "sha256": "16705aeb60d3314f4c9faaf0ee8d43e1d5eac893fc88db8833f6a55dfebdd461"
+  },
+  "2026-12-04-2-chart-1.png": {
+    "url": "/_blob/ea6882d19eba9b6dc518f288133117b4",
+    "sha256": "09c79c40215393c83bad686a69674ae43dc8f610774e4a8c8dac589eced044c2"
   }
 }

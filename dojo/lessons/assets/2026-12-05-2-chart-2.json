@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "One stalled data centre carries 233 of the day's 285 failed probes",
+  "x_label": "data centre",
+  "y_label": "failed probes in the day (out of 5760 each)",
+  "categories": ["dc-01", "dc-02", "dc-03", "dc-04", "dc-05", "dc-06", "dc-07", "dc-08", "dc-09", "dc-10", "dc-11", "dc-12"],
+  "series": [
+    {"name": "authoritative (90s)", "y": [3, 9, 6, 6, 4, 4, 181, 4, 3, 3, 5, 5]},
+    {"name": "resolver (600s)", "y": [0, 0, 0, 0, 0, 0, 52, 0, 0, 0, 0, 0]}
+  ],
+  "value_fmt": "%g"
+}

@@ -1,0 +1,7 @@
+flowchart TD
+  S["probe results from every data centre, every 60s"] --> I["SLI: share of probes whose answer was fresh"]
+  I --> O["SLO: a target percentage, held as an error budget"]
+  O --> B["burn rate: how fast this window is spending the budget"]
+  B --> G{"burn rate over the alert threshold?"}
+  G -- "yes" --> H["halt the rollout and roll back"]
+  G -- "no" --> C["promote the release to the next stage"]

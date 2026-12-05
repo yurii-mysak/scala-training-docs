@@ -1,0 +1,9 @@
+flowchart TD
+  T["activation matrix: 512 examples × 256 features"] --> BN["BatchNorm: mean and variance down a COLUMN"]
+  T --> LN["LayerNorm: mean and variance across a ROW"]
+  BN --> BND["one statistic per feature, shared by the batch"]
+  LN --> LND["one statistic per example, independent of the batch"]
+  BND --> BNU["train uses batch stats, inference uses running averages"]
+  LND --> LNU["same maths at train and inference, works at batch size 1"]
+  BNU --> V["both make the init scale almost irrelevant: step 6 gives sd 0.628 per layer for init 0.01 and 1.00 alike"]
+  LNU --> V

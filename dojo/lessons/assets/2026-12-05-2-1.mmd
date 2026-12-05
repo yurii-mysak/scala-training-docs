@@ -1,0 +1,11 @@
+flowchart TD
+  P["publisher writes a TXT record holding the current timestamp"] --> A1["authoritative ns1"]
+  P --> A2["authoritative ns2"]
+  P --> A3["authoritative ns3"]
+  A1 --> R["recursive resolver 1.1.1.1, may serve its cached answer until the TTL expires"]
+  F["probe running in every data centre, every 60s"] --> A1
+  F --> A2
+  F --> A3
+  F --> R
+  F --> V["age = now minus the timestamp inside the answer"]
+  V --> D["assert age <= 90s against authoritative, <= 600s against the resolver"]

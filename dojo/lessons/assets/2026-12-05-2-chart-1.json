@@ -1,0 +1,13 @@
+{
+  "type": "line",
+  "title": "The 5-minute window fires at minute 602; the 60-minute window at 612",
+  "x_label": "minute of the simulated day (the stall runs 600-659 in dc-07)",
+  "y_label": "burn rate (x the 99.9% SLO error rate)",
+  "series": [
+    {"name": "5-minute window", "x": [580, 590, 600, 610, 620, 630, 640, 650, 660, 670, 680, 690, 700, 710, 720, 730, 740],
+     "y": [0.0, 0.0, 0.0, 75.0, 83.33, 83.33, 83.33, 91.67, 66.67, 0.0, 0.0, 0.0, 0.0, 0.0, 4.17, 0.0, 0.0]},
+    {"name": "60-minute window", "x": [580, 590, 600, 610, 620, 630, 640, 650, 660, 670, 680, 690, 700, 710, 720, 730, 740],
+     "y": [1.74, 1.74, 1.39, 11.81, 25.69, 38.54, 52.43, 67.01, 79.51, 68.75, 54.86, 40.97, 27.08, 12.5, 0.35, 0.69, 0.69]}
+  ],
+  "hline": {"y": 14.4, "label": "alert threshold, burn rate 14.4"}
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://raw.githubusercontent.com/cs231n/cs231n.github.io/master/assets/nn1/sigmoid.jpeg",
+  "page": "https://cs231n.github.io/neural-networks-1/",
+  "credit": "Stanford CS231n course notes, Andrej Karpathy",
+  "license": "MIT",
+  "caption": "The sigmoid non-linearity squashes real numbers into [0,1]; both tails are flat, which is where the gradient dies"
+}

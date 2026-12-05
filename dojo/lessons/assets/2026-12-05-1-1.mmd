@@ -1,0 +1,10 @@
+flowchart TD
+  X["batch x, sd 1.0"] --> MM["z = x · W, gain = sqrt(fan_in) · sd(W)"]
+  MM --> F["h = f(z)"]
+  F --> G{"gain over the layer"}
+  G -- "< 1 (sd 0.01)" --> C["activations collapse: 0.16^10 = 1e-8"]
+  G -- "> 1 (sd 1.00)" --> S["tanh saturates / ReLU explodes to 1e10"]
+  G -- "≈ 1 (Xavier, He)" --> K["sd stays O(1) for all 10 layers"]
+  C --> B["backward multiplies the same factors: grad sd 1.4e-18"]
+  S --> B2["backward overflows or oscillates"]
+  K --> B3["grad sd 5e-5 at every layer: trainable"]

@@ -702,5 +702,29 @@
   "2026-12-04-2-chart-1.png": {
     "url": "/_blob/ea6882d19eba9b6dc518f288133117b4",
     "sha256": "09c79c40215393c83bad686a69674ae43dc8f610774e4a8c8dac589eced044c2"
+  },
+  "2026-12-05-1-chart-1.png": {
+    "url": "/_blob/952c039f1560e94358940dba6ff2b2b1",
+    "sha256": "78ad305934164ceeb43e8592a61df722cedc34dbba3442cf98b9aa42a97e51de"
+  },
+  "2026-12-05-1-chart-2.png": {
+    "url": "/_blob/657aaa530be1f88e0f7fff236dbf8a74",
+    "sha256": "99416892e1627ca8c95e4e071112e2e906386078efd8a04c90d13ccd91369d6d"
+  },
+  "2026-12-05-1-chart-3.png": {
+    "url": "/_blob/988671c0a43e90bb905e87d8d3eb9ab8",
+    "sha256": "a33345ef0b966c74ce7e860cb4447f44044103409057e41776ca2cc59851158f"
+  },
+  "2026-12-05-1-fig-1.jpeg": {
+    "url": "/_blob/47bccaa62b6e1770bc5442d1ba97f923",
+    "sha256": "868ce22824f5adb18197f077af3cdc7033e628d2fb13df9521625a0c12be2b73"
+  },
+  "2026-12-05-2-chart-1.png": {
+    "url": "/_blob/2250241fbd74ac62fb9908a1d74651da",
+    "sha256": "1025abd5d2caaa0288c083c6c26c91e1e8e9092f3c6a41a8d2413205f637c987"
+  },
+  "2026-12-05-2-chart-2.png": {
+    "url": "/_blob/e162eaf69e9f85e6f6790da28e8069db",
+    "sha256": "1524037cb11f907beabbb1fe499fc2118abf77dcb7120c658d2f3afd739c6932"
   }
 }

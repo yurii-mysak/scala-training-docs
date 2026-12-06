@@ -175,3 +175,5 @@
 {"ts": "2026-12-05T06:54:13Z", "event": "sent", "lesson": "2026-12-05-1", "by": "job", "note": "core · ai-ml-15"}
 {"ts": "2026-12-05T07:28:54Z", "event": "sent", "lesson": "2026-12-05-2", "by": "job", "note": "fresh · networking"}
 {"ts": "2026-12-05T07:45:12Z", "event": "sent", "lesson": null, "by": "job", "note": "day 51: 2026-12-05-1, 2026-12-05-2"}
+{"ts": "2026-12-06T06:54:05Z", "event": "sent", "lesson": "2026-12-06-1", "by": "job", "note": "core · claude-academy-06"}
+{"ts": "2026-12-06T07:00:31Z", "event": "sent", "lesson": "2026-12-06-2", "by": "job", "note": "fresh · architecture"}

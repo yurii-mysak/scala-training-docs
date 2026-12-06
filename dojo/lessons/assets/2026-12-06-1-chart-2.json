@@ -1,0 +1,32 @@
+{
+  "type": "bar",
+  "title": "Stating the goal and fixing a schema: +3 paths, zero letter-only cases, same guard count",
+  "x_label": "",
+  "y_label": "count over the same 30 cases",
+  "categories": [
+    "distinct outcome\ncodes (of 30)",
+    "distinct guards\nexercised",
+    "letter-only\ncases",
+    "guards only\nthis run found"
+  ],
+  "series": [
+    {
+      "name": "run A \u2014 rule only",
+      "y": [
+        24,
+        26,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "run B \u2014 goal stated + JSON schema",
+      "y": [
+        27,
+        26,
+        0,
+        3
+      ]
+    }
+  ]
+}

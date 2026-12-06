@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Adding one column breaks only the positional SELECT * consumer",
+  "x_label": "consumer",
+  "y_label": "rows parsed successfully (of 20)",
+  "categories": ["A: explicit projection", "B: SELECT * -> 3-field tuple", "C: SELECT * -> by name"],
+  "series": [
+    {"name": "schema v1 (3 columns)", "y": [20, 20, 20]},
+    {"name": "schema v2 (+ loyalty_tier)", "y": [20, 0, 20]}
+  ]
+}

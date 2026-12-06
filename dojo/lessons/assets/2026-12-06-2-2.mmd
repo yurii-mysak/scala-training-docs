@@ -1,0 +1,11 @@
+sequenceDiagram
+  participant Ag as agent
+  participant T as policies table
+  participant C as data contract
+  Ag->>T: SELECT premium_amount FROM policies
+  T-->>Ag: 149900
+  Note over Ag: with no contract the unit is a guess — reports 149900 EUR
+  Ag->>C: read schema, description and AI context
+  C-->>Ag: premium_amount is in cents, divide by 100
+  Ag->>T: SELECT premium_amount / 100 FROM policies
+  T-->>Ag: 1499.00

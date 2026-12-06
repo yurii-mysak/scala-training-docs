@@ -1,0 +1,8 @@
+flowchart TD
+  A["provider writes customers_snowflake_v1.odcs.yaml beside the pipeline code"] --> B["datacontract lint — is this a valid ODCS document?"]
+  B --> C["datacontract breaking — compare the schema with the previous version"]
+  C --> D["datacontract ci — run the quality rules against dev and staging data"]
+  D --> E["datacontract test --server prod — nightly, against production"]
+  E --> F["datacontract publish — push the contract to the marketplace"]
+  F --> G["consumer or agent finds the dataset and requests an access agreement"]
+  G --> H["provider approves; the consumer reads under the contract's terms"]

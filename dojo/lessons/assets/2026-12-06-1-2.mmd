@@ -1,0 +1,8 @@
+flowchart TD
+  G["state the GOAL and why it matters, not just the rule"]
+  S["SYSTEM PROMPT: the standing frame, re-sent on every turn"]
+  O["STRUCTURED OUTPUT: a schema every single item must fill"]
+  C["CODE EXECUTION: hand the exact or countable part to a program"]
+  K["CHECKPOINTS: stop at item 10, 20, 30 and re-check against the goal"]
+  R["what is left for review is a judgement call, not a counting error"]
+  G --> S --> O --> C --> K --> R

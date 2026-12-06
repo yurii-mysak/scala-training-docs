@@ -1,0 +1,10 @@
+flowchart TD
+  TIGHT["SHORT and CONCRETE - 'return only the status code' - tight control, near-total compliance"]
+  DRIFT["LONG and CONCRETE - '30 cases, each with a unique precondition' - DRIFT: the rule decays down the list"]
+  LETTER["SHORT and ABSTRACT - 'make the suite thorough' - LETTER OVER SPIRIT: wording met, goal missed"]
+  BOTH["LONG and ABSTRACT - 'design our whole test strategy' - both failures at once"]
+  DRIFT -->|"checkpoints: stop every 10 items, re-check against the goal"| TIGHT
+  DRIFT -->|"structured output: a schema each item must fill"| TIGHT
+  LETTER -->|"restate the goal instead of repeating the rule"| TIGHT
+  LETTER -->|"system prompt: a standing frame, re-sent every turn"| TIGHT
+  BOTH -->|"code execution: give the exact part to a program"| TIGHT

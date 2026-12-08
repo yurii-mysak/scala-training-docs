@@ -1,0 +1,9 @@
+flowchart TD
+  G["gradient g at step t"] --> M1["m = b1*m + (1-b1)*g"]
+  G --> V1["s = b2*s + (1-b2)*g*g"]
+  M1 --> MH["m_hat = m / (1 - b1^t)"]
+  V1 --> SH["s_hat = s / (1 - b2^t)"]
+  MH --> U["update = lr_t * m_hat / (sqrt(s_hat) + eps)"]
+  SH --> U
+  U --> W["AdamW adds a second term: lr_t * wd * p"]
+  W --> P["p = p - update - decay"]

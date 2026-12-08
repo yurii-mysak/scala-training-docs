@@ -1,0 +1,6 @@
+flowchart TD
+  P["pretraining: optimiser chosen with mixing probability p"] --> C["continued pretraining"]
+  C --> S["SFT: optimiser chosen independently"]
+  S --> R["RL with verifiable rewards"]
+  R --> E["benchmark average per combination"]
+  E --> D["decompose: pretrain effect + SFT effect + interaction"]

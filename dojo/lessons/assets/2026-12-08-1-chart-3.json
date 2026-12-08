@@ -1,0 +1,36 @@
+{
+  "type": "line",
+  "title": "Five decades of accuracy from the learning rate alone",
+  "x_label": "Adam base learning rate",
+  "y_label": "distance to (1, 1) after 2000 steps",
+  "log_y": true,
+  "log_x": false,
+  "series": [
+    {
+      "name": "constant lr",
+      "x": [
+        0.01,
+        0.03,
+        0.05
+      ],
+      "y": [
+        0.18919,
+        0.00062411,
+        2.9433e-06
+      ]
+    },
+    {
+      "name": "cosine decay + 100-step warmup",
+      "x": [
+        0.01,
+        0.03,
+        0.05
+      ],
+      "y": [
+        1.8038,
+        0.53789,
+        0.14762
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "type": "line",
+  "title": "Five Newton-Schulz steps pull the gradient's tiny singular value up 200x",
+  "x_label": "Newton-Schulz iteration (0 = after dividing by the Frobenius norm)",
+  "y_label": "singular value of the update matrix",
+  "log_y": true,
+  "series": [
+    {
+      "name": "sigma1 (dominant direction)",
+      "x": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "y": [
+        1.0,
+        0.701,
+        1.1136,
+        0.7207,
+        1.09,
+        1.1718
+      ]
+    },
+    {
+      "name": "sigma2 (weak direction)",
+      "x": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "y": [
+        0.003462,
+        0.011923,
+        0.041061,
+        0.141103,
+        0.472729,
+        0.696443
+      ]
+    }
+  ],
+  "hline": {
+    "y": 1.0,
+    "label": "perfectly orthogonal update"
+  },
+  "annotate": [
+    {
+      "x": 0,
+      "y": 0.003462,
+      "text": "ratio 289:1"
+    }
+  ]
+}

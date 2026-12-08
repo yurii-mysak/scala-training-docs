@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Each stage's optimiser moves the score; matching them does not",
+  "x_label": "pretraining optimiser",
+  "y_label": "SFT benchmark average (1.2B, 1x Chinchilla)",
+  "categories": ["AdamW pretrain", "Muon pretrain"],
+  "value_fmt": "%.1f",
+  "series": [
+    {"name": "AdamW for SFT", "y": [15.8, 17.4]},
+    {"name": "Muon for SFT", "y": [17.2, 18.8]}
+  ]
+}

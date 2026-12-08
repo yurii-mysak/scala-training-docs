@@ -1,0 +1,16 @@
+{
+  "type": "line",
+  "title": "Momentum arrives; SGD and Adam at lr 0.01 are still on the way after 2000 steps",
+  "x_label": "step",
+  "y_label": "distance to the minimum (1, 1)",
+  "log_y": true,
+  "series": [
+    {"name": "SGD, lr 1e-3", "x": [0, 500, 1000, 1500, 2000],
+     "y": [2.6926, 2.1272, 1.7509, 1.2538, 0.81881]},
+    {"name": "SGD + momentum 0.9, lr 1e-3", "x": [0, 500, 1000, 1500, 2000],
+     "y": [2.6926, 0.14505, 0.016829, 0.0020868, 0.00026070]},
+    {"name": "Adam, lr 1e-2", "x": [0, 500, 1000, 1500, 2000],
+     "y": [2.6926, 2.0550, 1.3645, 0.54739, 0.18919]}
+  ],
+  "annotate": [{"x": 2000, "y": 0.00026070, "text": "3100x closer than SGD", "dx": -150, "dy": 28}]
+}

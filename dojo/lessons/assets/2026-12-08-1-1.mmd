@@ -1,0 +1,11 @@
+flowchart TD
+  G["gradient g at the current point"] --> D{"what does the optimiser remember?"}
+  D -->|"nothing"| S["SGD: step = -lr*g"]
+  D -->|"a velocity v"| M["momentum: v = mu*v - lr*g, step = v"]
+  D -->|"a mean square s"| R["RMSProp: s = rho*s + (1-rho)*g*g"]
+  D -->|"both m and s"| A["Adam: m and s together"]
+  S --> P["new parameters p"]
+  M --> P
+  R --> P
+  A --> P
+  P --> N["next gradient"]

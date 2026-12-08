@@ -1,0 +1,8 @@
+flowchart TD
+  G["gradient G of a weight matrix"] --> M["momentum buffer: m = mu*m + G"]
+  M --> A["AdamW path: divide each coordinate by sqrt of its squared-gradient average"]
+  M --> N["Muon path: divide by the Frobenius norm of the matrix"]
+  N --> NS["5 Newton-Schulz steps, coefficients 3.4445, -4.7750, 2.0315"]
+  NS --> O["semi-orthogonal update O: every singular value near 1"]
+  A --> U1["step = -lr * sign-like per-coordinate update"]
+  O --> U2["step = -lr * O, every direction moved equally"]

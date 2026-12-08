@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Main effects dwarf the mismatch term: 0.80 and 0.70 against 0.20",
+  "x_label": "term in the decomposition",
+  "y_label": "benchmark points",
+  "categories": ["pretrain optimiser (main)", "SFT optimiser (main)", "mismatch (interaction)"],
+  "value_fmt": "%.2f",
+  "series": [
+    {"name": "absolute size of the term", "y": [0.80, 0.70, 0.20]}
+  ]
+}

@@ -1,0 +1,7 @@
+flowchart TD
+  A["same adapter, same harness"] --> B["tight budget: 1 hour per attempt"]
+  A --> C["generous budget: 4 hours per attempt"]
+  B --> D["fewer wasted steps fit inside the limit"]
+  C --> E["base model eventually finishes too"]
+  D --> F["gain appears as solve rate: 70.8% vs 56.2%"]
+  E --> G["gain appears as cost: 38% fewer tokens, 22% fewer calls"]

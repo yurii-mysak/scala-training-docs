@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant U as User
+    participant L as Leader
+    participant F1 as Follower 1 — lag 200 ms
+    participant F2 as Follower 2 — lag 3000 ms
+    U->>L: t=1000 ms, write plan=unlimited
+    L--)F1: change stream, applied at t=1200 ms
+    L--)F2: change stream, applied at t=4000 ms
+    U->>F2: t=1200 ms, reload the page
+    F2-->>U: plan=basic — read-your-writes violated
+    U->>F1: t=3400 ms, refresh wash history
+    F1-->>U: washes=3
+    U->>F2: t=3600 ms, refresh again
+    F2-->>U: washes=1 — monotonic reads violated

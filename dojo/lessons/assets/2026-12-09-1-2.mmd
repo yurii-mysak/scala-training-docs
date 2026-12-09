@@ -1,0 +1,9 @@
+flowchart TD
+    SS["Strict serializable"] --> LIN["Linearizable"]
+    LIN --> SEQ["Sequential"]
+    SEQ --> CAU["Causal"]
+    CAU --> PRAM["PRAM"]
+    CAU --> WFR["Writes follow reads"]
+    PRAM --> RYW["Read your writes - sticky available"]
+    PRAM --> MR["Monotonic reads - totally available"]
+    PRAM --> MW["Monotonic writes"]

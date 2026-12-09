@@ -1,0 +1,13 @@
+{
+  "type": "line",
+  "title": "The brevity term is worth at most 0.1, and dies at 30 tool calls",
+  "x_label": "tool calls used in a successful attempt (n)",
+  "y_label": "reward contribution  0.1 * clip(1 - n/30, 0, 1)",
+  "series": [
+    {"name": "tool-call term", "x": [0, 5, 10, 20, 30, 40], "y": [0.1000, 0.0833, 0.0667, 0.0333, 0.0000, 0.0000]}
+  ],
+  "hline": {"y": 0.0333, "label": "term at n = 20"},
+  "annotate": [
+    {"x": 30, "y": 0.0, "text": "saturates: no pressure past 30 calls"}
+  ]
+}

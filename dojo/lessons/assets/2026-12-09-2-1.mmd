@@ -1,0 +1,11 @@
+flowchart TD
+  H["agent harness: prompt, tools, loop"] --> T["task runs in a sandbox"]
+  T --> C["harness makes its normal model calls"]
+  C --> P["proxy records the generated tokens"]
+  P --> M["frozen base model + LoRA adapter"]
+  M --> T
+  T --> V["verifier grades the finished result"]
+  V --> R["reward: success, minus a tool-call term"]
+  R --> G["TRL AsyncGRPOTrainer, group-relative advantage"]
+  G --> L["LoRA weights updated (base stays frozen)"]
+  L --> M

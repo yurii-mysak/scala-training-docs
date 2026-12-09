@@ -1,0 +1,15 @@
+{
+  "type": "line",
+  "title": "At t=3500 ms the leader shows 3 washes, follower-2 still shows 1",
+  "x_label": "wall-clock time of the read (ms)",
+  "y_label": "washes the replica returns",
+  "series": [
+    {"name": "leader (lag 0 ms)", "x": [0, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000],
+     "y": [0, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3]},
+    {"name": "follower-1 (lag 200 ms)", "x": [0, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000],
+     "y": [0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 3, 3, 3]},
+    {"name": "follower-2 (lag 3000 ms)", "x": [0, 500, 1000, 1500, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 5500, 6000],
+     "y": [0, 0, 0, 0, 0, 0, 0, 1, 1, 2, 2, 2, 3]}
+  ],
+  "annotate": [{"x": 3500, "y": 1, "text": "monotonic-reads anomaly lives in this gap", "dx": 10, "dy": 40}]
+}

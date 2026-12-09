@@ -1,0 +1,36 @@
+{
+  "type": "hbar",
+  "title": "Adapter vs base: the post's published pass rates",
+  "x_label": "tasks solved (%)",
+  "y_label": "benchmark and harness setting",
+  "categories": [
+    "cwe-bench, Qwen4 + UltraCyber (p = 0.12)",
+    "Patch-Eval, Qwen4 + UltraCyber",
+    "SWE-bench Pro, Oh My Pi, xhigh, 32k",
+    "TB 2.1, Oh My Pi, xhigh, 32k",
+    "TB 2.1, Inkling 2 Mini + Pi, high, 1h"
+  ],
+  "value_fmt": "%.1f",
+  "series": [
+    {
+      "name": "base model",
+      "y": [
+        7.6,
+        41.1,
+        5.0,
+        41.0,
+        56.2
+      ]
+    },
+    {
+      "name": "with harness adapter",
+      "y": [
+        10.3,
+        48.0,
+        48.0,
+        59.0,
+        70.8
+      ]
+    }
+  ]
+}

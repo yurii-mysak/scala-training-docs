@@ -1,0 +1,25 @@
+{
+  "type": "bar",
+  "title": "One parMap description, five executors: 3206 ms down to 201 ms",
+  "x_label": "executor passed to run(es)",
+  "y_label": "wall clock for 16 x 200 ms tasks (ms)",
+  "categories": [
+    "sequential map",
+    "fixed(2)",
+    "fixed(4)",
+    "fixed(8)",
+    "cached"
+  ],
+  "series": [
+    {
+      "name": "wall clock (ms)",
+      "y": [
+        3203,
+        3206,
+        1204,
+        602,
+        201
+      ]
+    }
+  ]
+}

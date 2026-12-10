@@ -1,0 +1,8 @@
+flowchart TD
+    P["a value of type Par[A] — the function ExecutorService => Future[A]"]
+    P --> RUN["run(es)(p) — apply the function to a pool"]
+    RUN --> U["unit branch — UnitFuture, already complete, no thread"]
+    RUN --> F["fork branch — es.submit(Callable) returns FutureTask"]
+    U --> G["Future[A] — the caller chooses when to call get"]
+    F --> G
+    G --> B["get blocks the calling thread until the result is there"]

@@ -1,0 +1,7 @@
+flowchart TD
+  Q["question: subject named, answer absent"] --> B["stage 1: BM25 over single messages"]
+  B --> C["top 30 shortlist"]
+  C --> D["stage 2: cross-encoder rerank"]
+  D --> E["first 8 hits, scored by found@8"]
+  C --> F["gold outside the top 30 for 19-33% of questions"]
+  F --> G["stage 2 can never recover it"]

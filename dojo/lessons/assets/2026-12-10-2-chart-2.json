@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "On funes-memory, reranking recovers 55% of the headroom BM25 leaves",
+  "x_label": "single-message retrieval setting",
+  "y_label": "found@8, percent of 240 questions",
+  "categories": ["BM25 top 8", "rerankers, worst of five", "rerankers, best of five"],
+  "series": [
+    {"name": "found@8", "y": [47.0, 54.0, 58.0]}
+  ],
+  "hline": {"y": 67.0, "label": "BM25 top-30 ceiling"}
+}

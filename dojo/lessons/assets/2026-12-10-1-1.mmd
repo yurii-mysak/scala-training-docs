@@ -1,0 +1,9 @@
+flowchart TD
+    R["root — map2(fork(L), fork(R)) = 36"]
+    R --> L["L — map2(fork(LL), fork(LR)) = 10"]
+    R --> Rn["R — map2(fork(RL), fork(RR)) = 26"]
+    L --> LL["LL — map2(unit(1), unit(2)) = 3"]
+    L --> LR["LR — map2(unit(3), unit(4)) = 7"]
+    Rn --> RL["RL — map2(unit(5), unit(6)) = 11"]
+    Rn --> RR["RR — map2(unit(7), unit(8)) = 15"]
+    Legend["legend — nothing in this tree runs until run(es) is applied to the root"]

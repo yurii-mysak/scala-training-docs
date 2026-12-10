@@ -1,0 +1,51 @@
+{
+  "type": "line",
+  "title": "Sequential map grows with n; parMap on a cached pool stays at 200 ms",
+  "x_label": "number of 200 ms elements (n)",
+  "y_label": "wall clock (ms)",
+  "series": [
+    {
+      "name": "sequential List.map",
+      "x": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "y": [
+        200,
+        400,
+        800,
+        1601,
+        3203
+      ]
+    },
+    {
+      "name": "parMap on newCachedThreadPool()",
+      "x": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "y": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  ],
+  "annotate": [
+    {
+      "x": 16,
+      "y": 200,
+      "text": "16.0x faster at n=16",
+      "dx": -120,
+      "dy": 30
+    }
+  ]
+}

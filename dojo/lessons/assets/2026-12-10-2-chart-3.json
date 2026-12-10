@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Lab: exchange framing lifts found@8 from 2/4 to 4/4 on the toy transcript",
+  "x_label": "metric over the lab's four questions",
+  "y_label": "percent (MRR shown x 100)",
+  "categories": ["hit@1", "hit@5", "found@8", "MRR x 100"],
+  "series": [
+    {"name": "message-level hits", "y": [25.0, 50.0, 50.0, 37.5]},
+    {"name": "hits + exchange turns", "y": [50.0, 75.0, 100.0, 62.5]}
+  ]
+}

@@ -1,0 +1,9 @@
+flowchart TD
+  A["coding-agent transcripts (Parquet)"] --> B["ingest into the memory tool"]
+  C["676 questions with gold ids"] --> D["ask each question verbatim"]
+  B --> D
+  D --> E["reply: up to 8 hits"]
+  E --> F["map hits back to message ids"]
+  F --> G["JSON line: hit ids + reply length"]
+  G --> H["score.py"]
+  H --> I["hit@1, hit@5, found@8, MRR, median reply size"]

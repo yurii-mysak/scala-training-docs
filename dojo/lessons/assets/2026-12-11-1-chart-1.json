@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Reporting owns no word of the language and borrows five",
+  "x_label": "bounded context",
+  "y_label": "terms (of the ten everyday words)",
+  "categories": ["WashOps", "Billing", "Payments", "Equipment", "Reporting"],
+  "series": [
+    {"name": "owned (this context defines the word)", "y": [3, 3, 1, 3, 0]},
+    {"name": "borrowed (word means something else here)", "y": [3, 4, 0, 1, 5]}
+  ],
+  "value_fmt": "%d"
+}

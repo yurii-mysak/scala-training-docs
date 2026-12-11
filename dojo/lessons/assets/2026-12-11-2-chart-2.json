@@ -1,0 +1,9 @@
+{
+  "type": "bar",
+  "title": "A five-stage filter chain keeps 15 of 39 sample documents (38.5%)",
+  "x_label": "after stage",
+  "y_label": "documents remaining",
+  "categories": ["raw", "1 lang ID", "2 structural", "3 dedup", "4 classifier\nensemble", "5 political\nfilter"],
+  "series": [{"name": "documents kept", "y": [39, 29, 25, 19, 16, 15]}],
+  "value_fmt": "%d"
+}

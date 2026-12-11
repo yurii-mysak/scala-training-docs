@@ -1,0 +1,7 @@
+flowchart TD
+  A["Raw web, code, math, STEM, legal text"] --> B["Pretraining: predict the next token (20T tokens)"]
+  B --> C["Base model: continues text, does not answer"]
+  C --> D["SFT: prompt + answer pairs written by teacher models"]
+  D --> E["Instruct model: answers, follows format"]
+  E --> F["RL: auto-checkable tasks (unit tests, known answers, schema checks)"]
+  F --> G["Released model + released prompts and environments"]

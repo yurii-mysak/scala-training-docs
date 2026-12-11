@@ -1,0 +1,7 @@
+flowchart TD
+  E["domain expert: a member redeems a wash from a plan"] --> M["the model: Member, Plan, Redemption, Wash"]
+  M --> C["the code: redeem(plan) and class Plan"]
+  C --> T["tickets, dashboards and tests reuse the same words"]
+  T --> E
+  M -.->|"expert objects: nobody here says subscription"| R["rename model AND code in one commit"]
+  R --> M

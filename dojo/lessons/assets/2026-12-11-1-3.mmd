@@ -1,0 +1,8 @@
+flowchart TD
+  EQ["Site Equipment"] -->|"customer-supplier, upstream + shared kernel: SiteId, LaneId, Plate"| WO["Wash Operations"]
+  WO <-->|"partnership"| BI["Memberships and Billing"]
+  PSP["external payment processor"] -->|"their words, their versioning"| ACL["anticorruption layer"]
+  ACL --> PAY["Payments"]
+  PAY -->|"our Payment model only"| BI
+  WO -->|"open host service, published language: WashCompleted v2"| REP["Reporting"]
+  BI -->|"conformist"| REP

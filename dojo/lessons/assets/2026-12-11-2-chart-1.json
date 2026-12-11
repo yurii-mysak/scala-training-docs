@@ -1,0 +1,8 @@
+{
+  "type": "hbar",
+  "title": "Nemotron 3 Ultra's 20.0T mix: 9.1T is one released web corpus",
+  "x_label": "trillions of tokens (the two bars sum to the 20.0 T mix)",
+  "categories": ["rest of the mix (code, math,\nSTEM, legal, synthetic): 54.5%", "Nemotron-CC\n(English web, released): 45.5%"],
+  "series": [{"name": "tokens (T)", "y": [10.9, 9.1]}],
+  "value_fmt": "%.1f T"
+}

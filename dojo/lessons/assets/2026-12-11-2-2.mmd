@@ -1,0 +1,9 @@
+flowchart TD
+  A["Common Crawl WARC pages"] --> B["Text extraction and language ID"]
+  B --> C["Deduplication: exact, then fuzzy"]
+  C --> D["Quality classifier ensemble (keep if any member votes yes)"]
+  D --> E["High-quality bucket"]
+  D --> F["Low-quality bucket"]
+  F --> G["Synthetic rephrasing into usable text"]
+  E --> H["Final corpus: 9.1T tokens in the 3 Ultra mix"]
+  G --> H

@@ -1,0 +1,12 @@
+flowchart TD
+  subgraph S["Sales Context"]
+    SC["Customer, modelled for selling"]
+    SP["Product, modelled for selling"]
+  end
+  subgraph U["Support Context"]
+    UC["Customer, modelled for support"]
+    UP["Product, modelled for support"]
+    TK["Support Ticket, exists only here"]
+  end
+  SC <-->|"shared concept, two models"| UC
+  SP <-->|"shared concept, two models"| UP

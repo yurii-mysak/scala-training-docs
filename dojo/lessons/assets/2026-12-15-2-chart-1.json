@@ -1,0 +1,15 @@
+{
+  "type": "line",
+  "title": "Co-located inference collapses past 400 req/s; the remote split keeps serving",
+  "x_label": "offered load (req/s)",
+  "y_label": "p99 latency (ms, log scale)",
+  "log_y": true,
+  "series": [
+    {"name": "co-located (8 shared threads)", "x": [100, 200, 300, 350, 400, 450, 490],
+     "y": [20.0, 25.3, 37.0, 56.2, 567.2, 7980.1, 13800.8]},
+    {"name": "remote, 8 inference threads", "x": [100, 200, 300, 350, 400, 450, 490],
+     "y": [22.0, 22.0, 24.2, 25.8, 27.3, 29.6, 32.1]},
+    {"name": "remote, 4 inference threads", "x": [100, 200, 300, 350, 400, 450, 490],
+     "y": [22.0, 26.0, 29.5, 33.5, 42.0, 59.7, 148.2]}
+  ]
+}

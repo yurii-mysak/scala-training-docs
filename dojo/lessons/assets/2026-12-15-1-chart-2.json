@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Handshake and head-of-line blocking, priced in milliseconds (RTT = 60 ms)",
+  "x_label": "configuration",
+  "y_label": "milliseconds",
+  "categories": ["TCP + TLS 1.3", "QUIC, new connection", "QUIC, 0-RTT resumption"],
+  "series": [
+    {"name": "to the first request byte", "y": [120, 60, 0]},
+    {"name": "mean stream completion", "y": [420, 290, 230]},
+    {"name": "last byte of the page", "y": [480, 420, 360]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "The boundary's bill is queueing, not the network hop (remote, 4 inference threads)",
+  "x_label": "offered load (req/s)",
+  "y_label": "mean milliseconds per request",
+  "categories": ["100", "200", "300", "350", "400", "450", "490"],
+  "value_fmt": "%.1f",
+  "series": [
+    {"name": "queueing", "y": [0.0, 0.2, 0.8, 1.5, 3.1, 7.9, 44.6]},
+    {"name": "network hop", "y": [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]}
+  ]
+}

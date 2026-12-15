@@ -1,0 +1,13 @@
+flowchart TD
+  subgraph Before["Before: inference inside the workflow process"]
+    direction TB
+    A1["Workflow app, JVM"] <--> A2["Model via JNI: same heap, same threads"]
+  end
+  Before ==> After
+  subgraph After["After: inference behind a standard port"]
+    direction TB
+    B1["Workflow app, JVM"] <-->|"gRPC, Open Inference Protocol"| B2["Inference service"]
+    B2 --> B3["Adapter: Triton, for DNNs"]
+    B2 --> B4["Adapter: vLLM, for LLMs"]
+  end
+  After ==> CP["One control plane deploys both clusters and rolls both back"]

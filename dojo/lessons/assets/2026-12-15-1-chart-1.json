@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "One lost packet stalls every stream on TCP, only its own on QUIC",
+  "x_label": "stream",
+  "y_label": "rounds (RTTs) until the stream is complete",
+  "categories": ["s1", "s2", "s3", "s4", "s5", "s6"],
+  "series": [
+    {"name": "HTTP/3 over QUIC: per-stream delivery", "y": [3, 4, 4, 6, 2, 4]},
+    {"name": "HTTP/2 over TCP: one ordered byte stream", "y": [4, 6, 4, 6, 4, 6]}
+  ]
+}

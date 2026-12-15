@@ -1,0 +1,9 @@
+flowchart TD
+  A["Request arrives"] --> B["Wait for a workflow thread: queueing"]
+  B --> C["Workflow work, 12 ms: service"]
+  C --> D["Network hop, 2 ms: fixed"]
+  D --> E["Wait for an inference thread: queueing"]
+  E --> F["Inference work, 8 ms: service"]
+  F --> G["Response"]
+  B -.-> X["Tail latency: unbounded as utilisation nears 1"]
+  E -.-> X

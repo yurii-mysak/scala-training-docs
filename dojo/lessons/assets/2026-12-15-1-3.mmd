@@ -1,0 +1,8 @@
+flowchart TD
+  A["Client on Wi-Fi 192.0.2.17 port 51311"] --> B["QUIC packets carry connection ID 4a1f9c3e"]
+  B --> C["Server looks up state by connection ID"]
+  D["Phone switches to LTE 198.51.100.42 port 44120"] --> E["Same connection ID, new 4-tuple"]
+  E --> C
+  C --> F["Server sends PATH_CHALLENGE to the new address"]
+  F --> G["Client returns PATH_RESPONSE with the same data"]
+  G --> H["Path validated, congestion window restarts, streams continue"]

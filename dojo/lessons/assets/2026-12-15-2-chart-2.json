@@ -1,0 +1,13 @@
+{
+  "type": "bar",
+  "title": "Netflix's remote inference after tuning: p50 681 to 609 ms, p99 3,464 to 2,345 ms",
+  "x_label": "latency percentile",
+  "y_label": "milliseconds",
+  "categories": ["p50", "p99"],
+  "value_fmt": "%d",
+  "series": [
+    {"name": "remote, before tuning", "y": [681, 3464]},
+    {"name": "remote, after tuning", "y": [609, 2345]},
+    {"name": "co-located (derived from the ~16% / ~18% gap)", "y": [525, 1987]}
+  ]
+}

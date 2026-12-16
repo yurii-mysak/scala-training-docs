@@ -1,0 +1,10 @@
+flowchart TD
+  A["Pretraining corpus: web text, transcripts, papers"] --> B["Pretraining: predict the next token"]
+  F1["Intervention 1: filter high-risk documents out of the corpus"] -.-> A
+  B --> C["Assistant prior: what an AI assistant is expected to do next"]
+  F2["Intervention 2: post-training, RLHF and safety training"] -.-> C
+  C --> D["Prefill: the evaluation writes the first words of the reply"]
+  F3["Intervention 3: alignment-prefixing at inference"] -.-> D
+  D --> E["Continuation: the model finishes the reply"]
+  E --> G["Classifier judges the response"]
+  G --> H["Flag rate: flagged responses / total rollouts"]

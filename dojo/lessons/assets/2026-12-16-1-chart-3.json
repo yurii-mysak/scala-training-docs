@@ -1,0 +1,36 @@
+{
+ "type": "bar",
+ "title": "Weight-decay strength trades training loss for validation loss (epoch 300, no dropout)",
+ "x_label": "weight_decay in ParamsAdamW (lr 3e-3)",
+ "y_label": "cross-entropy loss at epoch 300",
+ "categories": [
+  "0",
+  "1e-4",
+  "1e-2",
+  "1e-1",
+  "1"
+ ],
+ "series": [
+  {
+   "name": "train loss",
+   "y": [
+    0.3629,
+    0.3536,
+    0.3771,
+    0.4029,
+    0.5097
+   ]
+  },
+  {
+   "name": "validation loss",
+   "y": [
+    0.4276,
+    0.4755,
+    0.411,
+    0.3507,
+    0.3058
+   ]
+  }
+ ],
+ "value_fmt": "%.4f"
+}

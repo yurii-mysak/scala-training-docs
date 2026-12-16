@@ -1,0 +1,9 @@
+flowchart TD
+  A["full network: 256 units per hidden layer, one shared set of weights"] --> B["step 1: this half of the units is masked out"]
+  A --> C["step 2: a different half is masked out"]
+  A --> D["step 3: a different half again"]
+  B --> E["each step trains a thinned sub-network, updating the shared weights"]
+  C --> E
+  D --> E
+  E --> F["evaluation, train = false: no mask, every unit active"]
+  F --> G["one network stands in for the average over the thinned ones"]

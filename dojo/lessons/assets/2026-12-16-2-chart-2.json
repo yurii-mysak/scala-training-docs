@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Research models: unfiltered runs vary 1-2%, broadly filtered runs stay at 0.3-0.9%",
+  "x_label": "pretraining run",
+  "y_label": "spontaneous misalignment flag rate (%)",
+  "categories": ["unfiltered runs", "broadly filtered runs"],
+  "value_fmt": "%g",
+  "series": [
+    {"name": "lowest run reported", "y": [1.0, 0.3]},
+    {"name": "highest run reported", "y": [2.0, 0.9]}
+  ]
+}

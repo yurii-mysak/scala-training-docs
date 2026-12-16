@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Simulation: the broad filter cuts the flag rate 11-fold, the narrow filter by a fifth",
+  "x_label": "pretraining corpus",
+  "y_label": "percent",
+  "categories": ["unfiltered", "narrow filter", "broad filter"],
+  "value_fmt": "%.3f",
+  "series": [
+    {"name": "flag rate (% of 20,000 rollouts)", "y": [1.150, 0.915, 0.105]},
+    {"name": "tokens removed (% of corpus)", "y": [0.0, 0.137, 2.811]}
+  ]
+}

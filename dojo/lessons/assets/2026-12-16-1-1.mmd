@@ -1,0 +1,12 @@
+flowchart TD
+  X["mini-batch x, labels y"] --> F["forward pass, train = true: linear, relu, dropout mask, ... , linear"]
+  F --> L["data loss: cross-entropy on this batch"]
+  L --> G["backward pass: gradients"]
+  G --> O["AdamW step on each weight"]
+  O --> WD["decoupled decay: w = w * (1 - lr * weight_decay)"]
+  WD --> W["updated weights"]
+  W --> F
+  W --> V["every 10 epochs: forward with train = false over the validation set"]
+  V --> E{"val_loss better than best so far?"}
+  E -->|"yes"| S["save best.safetensors, reset bad = 0"]
+  E -->|"no"| P["bad = bad + 1; stop when bad reaches patience"]

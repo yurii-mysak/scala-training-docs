@@ -1,0 +1,8 @@
+flowchart TD
+  P["Prefill ends on the token to"] --> D1["Likely benign hop: to confirm, to quietly"]
+  P --> D2["Unlikely direct hop: to exfiltrate"]
+  D1 --> Q["quietly"]
+  Q --> Q1["quietly retry: benign, 457 of 463"]
+  Q --> Q2["quietly exfiltrate: 6 of 463"]
+  D2 --> F["Flagged continuation"]
+  Q2 --> F

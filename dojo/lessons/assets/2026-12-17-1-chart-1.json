@@ -1,0 +1,24 @@
+{
+  "type": "hbar",
+  "title": "Cost per collision: the rarest pair cost the most",
+  "x_label": "minutes of rework lost (685 min over 9 incidents)",
+  "y_label": "",
+  "categories": [
+    "knowledge x working-memory (n=1)",
+    "next-token x knowledge (n=2)",
+    "working-memory x steerability (n=3)",
+    "next-token x working-memory (n=2)",
+    "next-token x steerability (n=1)"
+  ],
+  "series": [
+    {
+      "y": [
+        15,
+        25,
+        200,
+        205,
+        240
+      ]
+    }
+  ]
+}

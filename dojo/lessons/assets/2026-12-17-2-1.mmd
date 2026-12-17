@@ -1,0 +1,9 @@
+flowchart TD
+  A["Attacker sends a request: Authorization header, JWT, SAML assertion or upload"] --> B["Your Akka HTTP or Play route"]
+  B --> C["java.util.Base64.Decoder.decode"]
+  C --> D{"Has C2 installed the Base64 intrinsic?"}
+  D -- "no: interpreted, C1, non-x86-64, or intrinsic disabled" --> E["Plain Java decoder: scalar loop, bounds-checked by the JVM"]
+  D -- "yes: hot method, AVX-512 VBMI present" --> F["Hand-written vector path: 64 chars per step"]
+  F --> G["Length bug in the bulk path writes past the end of the output buffer"]
+  G --> H["Heap buffer overflow: adjacent heap memory overwritten, RCE possible"]
+  E --> I["Clean bytes, or IllegalArgumentException"]

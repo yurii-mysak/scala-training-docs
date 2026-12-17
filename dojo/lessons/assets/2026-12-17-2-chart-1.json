@@ -1,0 +1,64 @@
+{
+  "type": "line",
+  "title": "Base64 intrinsic off: 17x slower in the loop, 2.8x at decode(String)",
+  "x_label": "decoded payload size (bytes)",
+  "y_label": "decode throughput (MB/s)",
+  "log_x": true,
+  "log_y": true,
+  "series": [
+    {
+      "name": "intrinsic ON, buffer reuse",
+      "x": [
+        48,
+        768,
+        12288
+      ],
+      "y": [
+        6562.0,
+        28104.2,
+        32124.6
+      ]
+    },
+    {
+      "name": "intrinsic OFF, buffer reuse",
+      "x": [
+        48,
+        768,
+        12288
+      ],
+      "y": [
+        1620.8,
+        1935.3,
+        1929.7
+      ],
+      "style": "dashed"
+    },
+    {
+      "name": "intrinsic ON, decode(String)",
+      "x": [
+        48,
+        768,
+        12288
+      ],
+      "y": [
+        1605.0,
+        2687.6,
+        2943.5
+      ]
+    },
+    {
+      "name": "intrinsic OFF, decode(String)",
+      "x": [
+        48,
+        768,
+        12288
+      ],
+      "y": [
+        915.0,
+        1075.9,
+        1061.6
+      ],
+      "style": "dashed"
+    }
+  ]
+}

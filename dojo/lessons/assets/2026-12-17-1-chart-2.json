@@ -1,0 +1,65 @@
+{
+  "type": "heatmap",
+  "title": "Exposure on the four continuums (0 = safe end, 5 = limitation end)",
+  "x_label": "property",
+  "y_label": "",
+  "col_labels": [
+    "next-token",
+    "knowledge",
+    "working memory",
+    "steerability"
+  ],
+  "row_labels": [
+    "Lua refactor, monorepo",
+    "new POS module from spec",
+    "MCP server over POS DB",
+    "drafting a product spec",
+    "release notes from a diff",
+    "Akka Streams semantics",
+    "60-page contract summary"
+  ],
+  "matrix": [
+    [
+      2,
+      2,
+      5,
+      4
+    ],
+    [
+      3,
+      2,
+      3,
+      5
+    ],
+    [
+      2,
+      1,
+      3,
+      5
+    ],
+    [
+      4,
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      1,
+      2,
+      2
+    ],
+    [
+      4,
+      5,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      5,
+      2
+    ]
+  ]
+}

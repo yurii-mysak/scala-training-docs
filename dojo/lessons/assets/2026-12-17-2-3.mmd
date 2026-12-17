@@ -1,0 +1,9 @@
+flowchart TD
+  Q1{"JDK 8 or 11?"} -- "yes" --> SAFE1["Not affected"]
+  Q1 -- "no" --> Q2{"JDK 17.0.6+, 21, 25 or 27, below the fixed build?"}
+  Q2 -- "no, already at 17.0.21.1 / 21.0.13.1 / 25.0.5.1 / 27.0.1.1 or later" --> SAFE2["Patched"]
+  Q2 -- "yes" --> Q3{"x86-64 with AVX-512 VBMI? Ice Lake+ or Zen 4+"}
+  Q3 -- "no: ARM, Apple silicon, Graviton, older x86" --> SAFE3["Intrinsic never installed, not affected"]
+  Q3 -- "yes" --> Q4{"Does the app decode attacker-controlled Base64?"}
+  Q4 -- "no" --> SAFE4["No reachable path, still patch"]
+  Q4 -- "yes" --> HOT["Exposed: patch, or disable the intrinsic now"]

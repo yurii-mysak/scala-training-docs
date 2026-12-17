@@ -1,0 +1,8 @@
+flowchart TD
+  S["Input: 16384 Base64 characters"] --> K["Bulk path: whole blocks of 64 characters, one AVX-512 VBMI step each"]
+  S --> T["Tail: the characters left over, fewer than 64"]
+  K --> KB["256 vector steps, 48 bytes written per step"]
+  T --> TB["Scalar loop, 3 bytes per 4 characters, plus padding rules"]
+  KB --> O["One output byte array, sized once up front"]
+  TB --> O
+  O --> R["Bug class: how many bytes may the bulk path write before the tail must take over?"]

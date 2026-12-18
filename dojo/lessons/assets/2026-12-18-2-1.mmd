@@ -1,0 +1,10 @@
+flowchart TD
+  C["Client app: nine UDP flows in three priority classes"] --> P["Priority field per flow: u=0, u=3, u=6 plus the incremental flag"]
+  P --> R["CONNECT-UDP requests 1..9, one HTTP/3 request stream each"]
+  R --> OUT["One outer QUIC connection, client to relay"]
+  OUT --> REL["MASQUE relay: EPS scheduler decides which flow gets the next bytes"]
+  REL --> SEL{"Per-flow carriage chosen by the client"}
+  SEL -- "unreliable" --> DG["QUIC DATAGRAM frames: no retransmission"]
+  SEL -- "reliable" --> ST["QUIC streams: ordered, retransmitted"]
+  DG --> SRV["Target servers, reached over the relay-server link"]
+  ST --> SRV

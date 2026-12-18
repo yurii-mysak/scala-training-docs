@@ -1,0 +1,8 @@
+flowchart TD
+    K["key cart hashes onto the ring between nodes B and C"] --> P["Preference list for the key: C, D, E"]
+    P --> C["C stores the write"]
+    P --> E["E stores the write"]
+    P --> D["D is unreachable from the coordinator"]
+    D --> F["F, next healthy node on the ring, takes the copy"]
+    F --> H["F keeps it in a separate local store, hinted as D's"]
+    H --> R["D recovers; F delivers the hint to D and deletes its copy"]

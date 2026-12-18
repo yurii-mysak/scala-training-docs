@@ -1,0 +1,15 @@
+flowchart TD
+    W["Client writes cart = milk+eggs with w = 2"] --> CO["Coordinator sends it to all three replicas"]
+    CO --> A0["R0 stores v2, acks"]
+    CO --> A1["R1 stores v2, acks"]
+    CO --> A2["R2 is down, no ack, keeps v1"]
+    A0 --> OK["2 acks is at least w = 2, write reported OK"]
+    A1 --> OK
+    A2 --> BACK["R2 restarts, still holding v1, told nothing"]
+    OK --> RD["Client reads cart with r = 2"]
+    BACK --> RD
+    RD --> S0["R2 replies v1 milk, stale"]
+    RD --> S1["R0 replies v2 milk+eggs, fresh"]
+    S0 --> WIN["Highest version wins, v2 returned to the client"]
+    S1 --> WIN
+    WIN --> RR["Read repair writes v2 back to R2"]

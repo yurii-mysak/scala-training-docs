@@ -1,0 +1,18 @@
+flowchart TD
+    subgraph ATA["All-to-all: no single point of failure, messages can overtake"]
+      A1["EU"] --- A2["US"]
+      A2 --- A3["APAC"]
+      A1 --- A3
+    end
+    subgraph CIR["Circular, MySQL default: one dead node stops the ring"]
+      C1["EU"] --> C2["US"]
+      C2 --> C3["APAC"]
+      C3 --> C1
+    end
+    subgraph STR["Star: the root relays, and is the single point of failure"]
+      S1["EU"] --> S0["root"]
+      S0 --> S2["US"]
+      S0 --> S3["APAC"]
+    end
+    ATA ~~~ CIR
+    CIR ~~~ STR

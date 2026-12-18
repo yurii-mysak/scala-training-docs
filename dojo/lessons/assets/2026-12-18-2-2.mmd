@@ -1,0 +1,5 @@
+flowchart TD
+  CL["Client: nine CONNECT-UDP flows, three priority groups of three"]
+  CL -- "50 Mbps, 5 ms RTT: the bottleneck" --> RL["MASQUE relay running noq, with EPS scheduling added"]
+  RL -- "10 Gbps, 10 ms RTT" --> SV["Origin server, nine end-to-end HTTP/3 connections"]
+  SV --> F["Each flow fetches a 1 MB file"]

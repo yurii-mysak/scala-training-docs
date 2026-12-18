@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Urgency separates completion times; incremental reshapes each group",
+  "x_label": "flow (u = urgency, 0 is highest)",
+  "y_label": "completion time (ms)",
+  "categories": ["f1 u=0", "f2 u=0", "f3 u=0", "f4 u=3", "f5 u=3", "f6 u=3", "f7 u=6", "f8 u=6", "f9 u=6"],
+  "series": [
+    {"name": "(a) no priorities, fair share", "y": [1515.0, 1515.0, 1515.0, 1515.0, 1515.0, 1515.0, 1515.0, 1515.0, 1515.0]},
+    {"name": "(b) urgency, incremental=false", "y": [173.0, 341.0, 509.0, 677.0, 844.0, 1012.0, 1180.0, 1348.0, 1515.0]},
+    {"name": "(c) urgency, incremental=true", "y": [509.0, 509.0, 509.0, 1012.0, 1012.0, 1012.0, 1515.0, 1515.0, 1515.0]}
+  ]
+}

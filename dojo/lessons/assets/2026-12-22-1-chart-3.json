@@ -1,0 +1,22 @@
+{
+  "type": "bar",
+  "title": "Local connectivity saves 110x; weight sharing saves another 1024x",
+  "x_label": "how one 3x3 layer over a 32x32x3 input is wired (16 outputs per position)",
+  "y_label": "learnable parameters (log scale)",
+  "log_y": true,
+  "value_fmt": "%d",
+  "categories": [
+    "conv 3->16, 3x3\n(local + shared)",
+    "locally connected 3x3\n(local, not shared)",
+    "fully connected\n3072 -> 16384"
+  ],
+  "series": [
+    {
+      "y": [
+        448,
+        458752,
+        50348032
+      ]
+    }
+  ]
+}

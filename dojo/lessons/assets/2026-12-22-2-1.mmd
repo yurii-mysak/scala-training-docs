@@ -1,0 +1,10 @@
+flowchart TD
+  D["architecture document (JSON)"] --> N["nodes[]"]
+  D --> R["relationships[]"]
+  D --> C["controls"]
+  D --> X["flows[], metadata, adrs[]"]
+  N --> NR["required: unique-id, node-type, name, description"]
+  R --> RR["required: unique-id, relationship-type"]
+  R --> RT["relationship-type is one of: interacts, connects, deployed-in, composed-of, options"]
+  C --> CD["each control: description + requirements[]"]
+  CD --> CR["each requirement: requirement-url, plus config or config-url"]

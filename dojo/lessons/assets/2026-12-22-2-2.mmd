@@ -1,0 +1,9 @@
+flowchart TD
+  A["payments.architecture.json (owned by the team)"] --> V["calm validate"]
+  P["payments.pattern.json (owned by the organisation)"] --> V
+  M["CALM meta-schema: core.json, control.json"] --> V
+  Q["tls-requirement.json (the control requirement schema)"] --> V
+  V --> S["Spectral lint rules"]
+  S --> G{"every rule passes?"}
+  G -->|yes| OK["PR gate green; diagram regenerated from the JSON"]
+  G -->|no| NO["PR gate red; names the relationship and the rule that failed"]

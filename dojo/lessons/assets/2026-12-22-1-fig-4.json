@@ -1,0 +1,7 @@
+{
+  "url": "https://raw.githubusercontent.com/cs231n/cs231n.github.io/master/assets/cnn/stride.jpeg",
+  "page": "https://cs231n.github.io/convolutional-networks/",
+  "credit": "Stanford CS231n course notes (Andrej Karpathy)",
+  "license": "MIT (repository LICENSE, github.com/cs231n/cs231n.github.io)",
+  "caption": "CS231n's own sliding-filter example: one spatial dimension, W = 5 zero-padded to 7, filter weights [1, 0, -1], stride 1 on the left and stride 2 on the right"
+}

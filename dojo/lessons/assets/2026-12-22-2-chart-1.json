@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Same drawing, same 4 boundary crossings: 3 violations before the gate, 0 after",
+  "x_label": "what calm validate counted",
+  "y_label": "count",
+  "categories": ["cross-boundary links", "checks run", "violations"],
+  "series": [
+    {"name": "v1 drawn from the diagram", "y": [4, 13, 3]},
+    {"name": "v2 after fixing the model", "y": [4, 16, 0]}
+  ]
+}

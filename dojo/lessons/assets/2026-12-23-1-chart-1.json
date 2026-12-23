@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Blocking fork wedges once nesting depth exceeds the pool size",
+  "x_label": "fixed thread pool size",
+  "y_label": "deepest fork nesting that completes",
+  "categories": ["pool 1", "pool 2", "pool 4", "pool 8"],
+  "series": [
+    {"name": "blocking fork (7.2)", "y": [1, 2, 4, 8]},
+    {"name": "callback fork (7.3.4), tested to 64", "y": [64, 64, 64, 64]}
+  ],
+  "value_fmt": "%g"
+}

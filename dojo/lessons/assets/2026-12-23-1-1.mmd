@@ -1,0 +1,15 @@
+sequenceDiagram
+  participant M as main thread
+  participant Q as pool queue
+  participant T as the one pool thread
+  Note over M,T: blocking fork from 7.2, pool of one thread
+  M->>Q: submit outer task
+  Q->>T: run outer task
+  T->>Q: submit inner task
+  T-->>T: block on innerFuture.get
+  Note over Q,T: inner task waits in the queue, and the only thread is held by the waiter
+  Note over M,T: callback fork from 7.3.4, same pool of one thread
+  M->>Q: submit outer task
+  Q->>T: run outer task, which submits the inner task and returns the thread
+  Q->>T: run inner task, which calls the callback with 1
+  T-->>M: latch released, run returns 1

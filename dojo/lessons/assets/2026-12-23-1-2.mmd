@@ -1,0 +1,7 @@
+flowchart TD
+  C["choice: a Par of Boolean picks one of two"] --> CN["choiceN, Exercise 7.11: a Par of Int picks one of N"]
+  CN --> CM["choiceMap, Exercise 7.12: a Par of K picks from a Map of K to Par"]
+  CM --> CH["chooser, Exercise 7.13: a Par of A and a function from A to Par of B"]
+  CH --> FM["flatMap: the same signature, the name it already had"]
+  FM --> J["join, Exercise 7.14: a Par of Par of A flattened to a Par of A"]
+  J -. "flatMap pa f equals join of map pa f, and join ppa equals flatMap ppa identity" .-> FM

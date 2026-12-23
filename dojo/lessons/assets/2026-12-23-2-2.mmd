@@ -1,0 +1,8 @@
+flowchart TD
+  V["at load: every token's text in the vocabulary"] --> L["run the merge loop once on that text"]
+  L --> Q{"did it tokenize to the token itself?"}
+  Q -->|yes| FY["mark foldable, add its text to the fold table"]
+  Q -->|no| FN["leave it out: it is only reachable by merging"]
+  FY --> PH["build one perfect hash over the foldable texts"]
+  FN --> PH
+  PH --> R["GPT-2: 49,912 of 50,257 tokens foldable"]

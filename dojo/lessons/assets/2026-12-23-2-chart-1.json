@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "The fold table removes 38 of 39 merge steps in English, 55 of 66 in Ukrainian",
+  "x_label": "sentence encoded by the lab's miniature BPE tokenizer",
+  "y_label": "merge-loop steps for the whole sentence",
+  "categories": ["English (10 pre-tokens, 9 fold)", "Ukrainian (7 pre-tokens, 6 fold)"],
+  "series": [
+    {"name": "no fold table: every pre-token runs the merge loop", "y": [39, 66]},
+    {"name": "with fold table: only non-folding pre-tokens do", "y": [1, 11]}
+  ]
+}

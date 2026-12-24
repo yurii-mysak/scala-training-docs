@@ -1,0 +1,7 @@
+flowchart TD
+  V["value: Rect w=2.0 h=2.0"] --> A1["arm 1 — Circle r, guard r below 1.0"]
+  A1 -->|"no fit"| A2["arm 2 — Circle, any r"]
+  A2 -->|"no fit"| A3["arm 3 — Rect w h, guard w equals h"]
+  A3 -->|"fits, binds w=2.0 h=2.0"| O1["returns: square"]
+  A3 -->|"no fit"| A4["arm 4 — underscore, catch-all"]
+  A4 --> O2["returns: other rectangle"]

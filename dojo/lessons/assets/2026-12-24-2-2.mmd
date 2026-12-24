@@ -1,0 +1,10 @@
+flowchart TD
+  P["more length pressure during training"] --> S["rollouts get shorter"]
+  S --> C["cheaper: fewer output tokens per solved attempt"]
+  S --> R["risk: the model stops before the task is solved"]
+  C --> K1["step 120: tokens -28%"]
+  R --> K1
+  K1 --> D["average score -12.8 points: not released"]
+  C --> K2["step 140: tokens -19%"]
+  R --> K2
+  K2 --> E["average score -0.4 points: released"]

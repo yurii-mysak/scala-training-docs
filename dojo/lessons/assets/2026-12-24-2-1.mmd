@@ -1,0 +1,14 @@
+flowchart TD
+  T["one training task"] --> L["rollouts at low effort"]
+  T --> H["rollouts at high effort"]
+  T --> X["rollouts at xhigh effort"]
+  L --> LR["reward: solved, minus length penalty capped at 8k"]
+  H --> HR["reward: solved, minus length penalty capped at 16k"]
+  X --> XR["reward: solved, minus length penalty capped at 32k"]
+  LR --> LA["advantages computed inside the low group only"]
+  HR --> HA["advantages computed inside the high group only"]
+  XR --> XA["advantages computed inside the xhigh group only"]
+  LA --> U["three losses averaged equally into one update"]
+  HA --> U
+  XA --> U
+  U --> W["one LoRA adapter; base weights stay frozen"]

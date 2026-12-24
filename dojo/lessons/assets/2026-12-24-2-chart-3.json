@@ -1,0 +1,14 @@
+{
+  "type": "scatter",
+  "title": "Accuracy and length trade off directly",
+  "x_label": "change in output tokens per solved attempt (%)",
+  "y_label": "change in average accuracy (points)",
+  "series": [
+    {"x": [0.0, -19.0, -28.0], "y": [0.0, -0.4, -12.8]}
+  ],
+  "annotate": [
+    {"x": 0.0, "y": 0.0, "text": "base model", "dx": -70, "dy": -28},
+    {"x": -19.0, "y": -0.4, "text": "step 140 (released)", "dx": -40, "dy": -38},
+    {"x": -28.0, "y": -12.8, "text": "step 120 (not released)", "dx": 30, "dy": 28}
+  ]
+}

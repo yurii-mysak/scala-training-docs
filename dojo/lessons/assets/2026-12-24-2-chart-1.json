@@ -1,0 +1,11 @@
+{
+  "type": "line",
+  "title": "One penalty, three caps: 8k tokens costs `low` the full penalty and `xhigh` a quarter of it",
+  "x_label": "output tokens in the rollout",
+  "y_label": "length penalty (fraction of the cap)",
+  "series": [
+    {"name": "low (cap 8k)", "x": [0, 4000, 8000, 16000, 24000, 32000, 40000], "y": [0.0, 0.5, 1.0, 1.0, 1.0, 1.0, 1.0]},
+    {"name": "high (cap 16k)", "x": [0, 4000, 8000, 16000, 24000, 32000, 40000], "y": [0.0, 0.25, 0.5, 1.0, 1.0, 1.0, 1.0]},
+    {"name": "xhigh (cap 32k)", "x": [0, 4000, 8000, 16000, 24000, 32000, 40000], "y": [0.0, 0.125, 0.25, 0.5, 0.75, 1.0, 1.0]}
+  ]
+}

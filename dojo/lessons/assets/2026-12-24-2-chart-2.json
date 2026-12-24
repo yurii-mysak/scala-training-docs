@@ -1,0 +1,33 @@
+{
+  "type": "bar",
+  "title": "Step 140 vs the base model: the only real accuracy cost sits at `low` effort",
+  "x_label": "reasoning effort the adapter was run at",
+  "y_label": "change in avg@3 accuracy (points)",
+  "categories": [
+    "low",
+    "high",
+    "xhigh"
+  ],
+  "series": [
+    {
+      "name": "Terminal-Bench 2.1",
+      "y": [
+        -4.5,
+        1.4,
+        1.6
+      ]
+    },
+    {
+      "name": "SWE-bench Pro Hard",
+      "y": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "value_fmt": "%+.1f",
+  "hline": {
+    "y": 0
+  }
+}

@@ -1,0 +1,17 @@
+flowchart TD
+  subgraph SC["Scala 3"]
+    S1["enum Shape"] --> S2["case Circle(r: Double)"]
+    S1 --> S3["case Rect(w: Double, h: Double)"]
+    S2 --> S4["arm: case Circle(r) then Pi * r * r"]
+    S3 --> S5["arm: case Rect(w, h) then w * h"]
+  end
+  subgraph RS["Rust"]
+    R1["enum Shape"] --> R2["Circle with field r: f64"]
+    R1 --> R3["Rect with fields w: f64, h: f64"]
+    R2 --> R4["arm: Shape::Circle r then PI * r * r"]
+    R3 --> R5["arm: Shape::Rect w, h then w * h"]
+  end
+  S4 ~~~ R1
+  N["Delete one arm — Scala: E029 warning, then MatchError at run time. Rust: E0004, no binary"]
+  R4 --- N
+  R5 --- N

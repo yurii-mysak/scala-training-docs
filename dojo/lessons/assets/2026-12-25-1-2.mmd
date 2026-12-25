@@ -1,0 +1,14 @@
+flowchart LR
+  P["one training photo, label = cat"] --> C["Compose: the pipeline, sampled fresh every epoch"]
+  C --> A1["horizontal flip"]
+  C --> A2["random crop and resize"]
+  C --> A3["small rotation"]
+  C --> A4["brightness and contrast jitter"]
+  C --> A5["blur"]
+  C --> A6["cutout, erase a patch"]
+  A1 --> L["label = cat, unchanged"]
+  A2 --> L
+  A3 --> L
+  A4 --> L
+  A5 --> L
+  A6 --> L

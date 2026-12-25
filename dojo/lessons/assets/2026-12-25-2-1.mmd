@@ -1,0 +1,6 @@
+flowchart TD
+  A["One task = one whole table"] --> B["Labelled rows: features and target"]
+  A --> C["Query rows: features only"]
+  B --> D["Frozen TFM reads both in one forward pass"]
+  C --> D
+  D --> E["Predicted targets for the query rows"]

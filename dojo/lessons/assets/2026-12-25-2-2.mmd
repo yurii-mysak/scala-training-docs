@@ -1,0 +1,8 @@
+flowchart TD
+  P["Pretrained TFM, weights unchanged"] --> S["Adversary searches generator configurations"]
+  R["Reference distribution built from real datasets"] --> S
+  S --> W["Configurations with the largest optimality gap"]
+  W --> G["Sample fresh synthetic datasets"]
+  G --> T["Continue training the same weights"]
+  T --> S
+  T --> O["Same architecture, same inference procedure"]

@@ -1,0 +1,13 @@
+flowchart TD
+  I["your image, 224 x 224 x 3"] --> B
+  subgraph B["FROZEN pretrained base: weights never updated"]
+    direction TD
+    C1["conv + ReLU + pool blocks, trained on ImageNet"] --> C2["feature vector, the CNN codes"]
+  end
+  B --> H
+  subgraph H["NEW head: the only trainable weights"]
+    direction TD
+    D1["linear layer, your N classes"] --> D2["softmax"]
+  end
+  H --> O["class scores for your task"]
+  G["gradients from your loss"] -.->|"stop here"| H

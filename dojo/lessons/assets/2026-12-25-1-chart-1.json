@@ -1,0 +1,17 @@
+{
+  "type": "heatmap",
+  "title": "When and how to fine-tune: the four cases",
+  "x_label": "how similar the new data is to ImageNet",
+  "y_label": "how much new data you have",
+  "matrix": [[1, 3], [2, 4]],
+  "row_labels": ["small", "large"],
+  "col_labels": ["similar", "very different"],
+  "cmap": "Blues",
+  "value_fmt": "{:g}",
+  "value_names": {
+    "1": "1  linear head on top codes",
+    "2": "2  fine-tune the whole net",
+    "3": "3  linear head, earlier layer",
+    "4": "4  init pretrained, fine-tune"
+  }
+}

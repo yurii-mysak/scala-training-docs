@@ -1,0 +1,13 @@
+{
+  "type": "bar",
+  "title": "The adversary's target shrinks: optimality gap per generator configuration",
+  "x_label": "generator configuration",
+  "y_label": "optimality gap (stump accuracy - model accuracy)",
+  "categories": ["clean", "noisy", "mcar-40", "vdm-40", "vdm-60"],
+  "series": [
+    {"name": "round 1 (mean imputation)", "y": [0.032, -0.003, 0.036, 0.350, 0.442]},
+    {"name": "round 2 (+ missingness indicator)", "y": [0.032, -0.003, 0.072, 0.090, -0.010]}
+  ],
+  "value_fmt": "%.3f",
+  "hline": {"y": 0.0, "label": "model matches the baseline"}
+}

@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Kumo vs TabPFN-3.5: win rate before and after RAD-TFM training",
+  "x_label": "task set",
+  "y_label": "win rate against TabPFN-3.5 (%)",
+  "categories": ["synthetic tasks with\nvalue-dependent missingness", "40 real datasets,\nmissingness injected at 77%"],
+  "series": [
+    {"name": "before RAD-TFM training", "y": [12, 30]},
+    {"name": "after RAD-TFM training", "y": [92, 60]}
+  ],
+  "value_fmt": "%g%%"
+}

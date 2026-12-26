@@ -1,0 +1,14 @@
+flowchart TD
+  REPO["MembershipRepository: loads and saves the whole aggregate"] --> ROOT
+  subgraph AGG["Membership aggregate = the consistency boundary"]
+    ROOT["Membership (aggregate root): id, lastIncludedWashOn"]
+    ROOT --> PID["PlanId (value object)"]
+    ROOT --> PL["Plate (value object), 0..n"]
+    ROOT --> BP["BillingPeriod (value object)"]
+    PL --- INV["invariants, true after every transaction: plates within the plan limit; one included wash per calendar day; no backdated redemption"]
+  end
+  subgraph OUT["outside the boundary - a separate transaction"]
+    BUS["event publisher"] -.->|"eventually consistent"| WT["WashTransaction (its own aggregate root)"]
+  end
+  ROOT -->|"domain event: WashRedeemed"| BUS
+  WT -.->|"membershipId only, never an object reference"| ROOT

@@ -1,0 +1,13 @@
+{
+  "type": "bar",
+  "title": "Shrinking the Membership aggregate: 421 rows per command become 1",
+  "x_label": "aggregate design (what sits inside the boundary)",
+  "y_label": "count per redeemWash / per day (log scale)",
+  "categories": ["A whole history inside", "B this period inside", "C root + value objects"],
+  "series": [
+    {"name": "rows loaded and saved per redeemWash", "y": [421, 32, 1]},
+    {"name": "writes serialised on the root row, per day", "y": [6, 6, 1]}
+  ],
+  "log_y": true,
+  "value_fmt": "%d"
+}

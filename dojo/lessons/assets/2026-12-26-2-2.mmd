@@ -1,0 +1,11 @@
+flowchart TD
+  Q["Question: needs facts 1, 2 and 4"] --> A1["Agent 1 holds 0,1,3,4,5"]
+  Q --> A2["Agent 2 holds 0,2,3,4,5"]
+  Q --> A3["Agent 3 holds 0,2,3,4,5"]
+  Q --> A4["Agent 4 holds 0,1,2,4,5"]
+  A1 --> B["Board: facts only, no opinions"]
+  A2 --> B
+  A3 --> B
+  A4 --> B
+  B --> R["Re-read: union is 0,1,2,3,4,5 — complete"]
+  R --> V["Majority vote over four informed answers"]

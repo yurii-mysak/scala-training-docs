@@ -1,0 +1,10 @@
+{
+  "type": "hbar",
+  "title": "HiddenBench: what agents send beats that they talk",
+  "x_label": "accuracy (%) on HiddenBench",
+  "y_label": "protocol",
+  "categories": ["Blackboard (messages)", "Full-information single agent", "Fact forwarding", "Shared context + forwarding"],
+  "series": [
+    {"name": "accuracy", "y": [36.9, 94.2, 95.9, 97.2]}
+  ]
+}

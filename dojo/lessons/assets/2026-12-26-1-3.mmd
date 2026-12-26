@@ -1,0 +1,14 @@
+sequenceDiagram
+  participant CH as Command handler
+  participant RP as MembershipRepository
+  participant MB as Membership root
+  participant EV as Event publisher
+  participant WT as WashTransaction aggregate
+  CH->>RP: load m-4471
+  RP-->>CH: the whole aggregate, 1 row
+  CH->>MB: redeemWash KA1234AB on 2026-12-07
+  MB-->>CH: Right next state plus WashRedeemed
+  CH->>RP: save next state
+  Note over CH,RP: one transaction, one aggregate
+  CH->>EV: publish WashRedeemed
+  EV-->>WT: record the wash, eventually

@@ -214,3 +214,5 @@
 {"ts": "2026-12-25T06:53:57Z", "event": "sent", "lesson": "2026-12-25-1", "by": "job", "note": "core · ai-ml-19"}
 {"ts": "2026-12-25T07:06:23Z", "event": "sent", "lesson": "2026-12-25-2", "by": "job", "note": "fresh · ai-ml"}
 {"ts": "2026-12-25T07:24:34Z", "event": "sent", "lesson": null, "by": "job", "note": "day 64: 2026-12-25-1, 2026-12-25-2"}
+{"ts": "2026-12-26T06:53:29Z", "event": "sent", "lesson": "2026-12-26-1", "by": "job", "note": "core · architecture-08"}
+{"ts": "2026-12-26T06:59:57Z", "event": "sent", "lesson": "2026-12-26-2", "by": "job", "note": "fresh · ai-ml"}

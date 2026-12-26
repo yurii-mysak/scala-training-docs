@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "A facts-only board wins on SPLIT evidence, loses on SHARED",
+  "x_label": "strategy (4 agents, same generation budget)",
+  "y_label": "questions solved out of 60",
+  "categories": ["Serial solo", "Independent vote", "Visible board", "Hidden board"],
+  "series": [
+    {"name": "SPLIT", "y": [28, 28, 54, 24]},
+    {"name": "SHARED", "y": [60, 58, 54, 54]}
+  ]
+}

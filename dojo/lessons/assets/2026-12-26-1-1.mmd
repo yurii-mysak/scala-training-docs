@@ -1,0 +1,12 @@
+flowchart TD
+  subgraph ORD["Order aggregate"]
+    R["Order (aggregate root)"]
+    L1["LineItem"]
+    L2["LineItem"]
+    R --> L1
+    R --> L2
+  end
+  OUT["anything outside: service, repository, UI"] --> R
+  OUT -.->|"forbidden: no reference straight to a LineItem"| L1
+  R -->|"customerId"| CU["Customer (a different aggregate)"]
+  L1 -->|"productId"| PR["Product (a different aggregate)"]

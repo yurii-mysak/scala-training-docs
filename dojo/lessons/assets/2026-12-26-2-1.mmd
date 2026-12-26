@@ -1,0 +1,8 @@
+flowchart TD
+  S["Serial solo: one agent, full budget, slowest"]
+  P["Independent vote: four agents in parallel, faster"]
+  T["Communicating team: parallel, plus a shared board"]
+  U["Solo given every fact up front: accurate, still slow"]
+  S -- "split the budget: move LEFT, faster" --> P
+  P -- "share useful clues: move UP, more accurate" --> T
+  S -- "share useful clues: move UP, more accurate" --> U

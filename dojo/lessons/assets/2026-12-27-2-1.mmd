@@ -1,0 +1,11 @@
+flowchart TD
+  A["DNS Records API / dashboard"] --> B[("zone database")]
+  S["another service changes a zone setting"] --> B
+  B --> K["Kafka topics"]
+  K --> AG["DNS Kafka Aggregator"]
+  AG --> SC["unified scheduler"]
+  SC --> P["targeted build planner"]
+  P --> ZB["Zone Builder"]
+  ZB --> QS[("Quicksilver KV store")]
+  QS --> E["edge answers queries"]
+  ZB -. "re-reads fresh state before executing" .-> B

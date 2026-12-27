@@ -1,0 +1,13 @@
+{
+  "type": "line",
+  "title": "Staleness after a failover is about half a TTL on average, a full TTL at worst",
+  "x_label": "record TTL on the A record (seconds, log scale)",
+  "y_label": "seconds a service keeps using the old IP (log scale)",
+  "series": [
+    {"name": "mean over 12 failover instants x 60 services", "x": [30, 60, 300, 900, 3600, 86400], "y": [22.3, 33.0, 142.5, 418.9, 1655.4, 43206.7], "style": "line"},
+    {"name": "worst case observed", "x": [30, 60, 300, 900, 3600, 86400], "y": [41, 70, 290, 838, 3315, 82815], "style": "dashed"}
+  ],
+  "annotate": [{"x": 300, "y": 290, "text": "TTL 300s: up to 290s on the old IP"}],
+  "log_x": true,
+  "log_y": true
+}

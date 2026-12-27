@@ -1,0 +1,10 @@
+{
+  "type": "hbar",
+  "title": "Cloudflare's build mix over 24 hours after targeted builds shipped",
+  "x_label": "share of all Zone Builder builds (%)",
+  "y_label": "build type",
+  "categories": ["resources only", "full zone", "resources and metadata", "apex and metadata", "purge"],
+  "series": [
+    {"name": "share of builds", "y": [86.81, 7.04, 2.54, 2.30, 1.30]}
+  ]
+}

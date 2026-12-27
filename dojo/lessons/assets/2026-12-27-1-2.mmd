@@ -1,0 +1,9 @@
+flowchart TD
+  TA["trust anchor: root KSK, shipped with the resolver"] --> RDS
+  RDS["root zone: DS for com, signed by the root"] -->|"hash must match"| CK
+  CK["com zone: DNSKEY set, KSK and ZSK"] --> CDS
+  CDS["com zone: DS for example.com, signed by com"] -->|"hash must match"| EK
+  EK["example.com zone: DNSKEY set, KSK and ZSK"] --> SIG
+  SIG["RRSIG over A api.example.com, made with the ZSK"] -->|"verifies"| OK
+  OK["answer returned with the AD flag set"]
+  SIG -.->|"any link missing, expired or mismatched"| BAD["SERVFAIL - the client gets no answer at all"]

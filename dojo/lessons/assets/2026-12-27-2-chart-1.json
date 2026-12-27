@@ -1,0 +1,37 @@
+{
+  "type": "bar",
+  "title": "Records touched over one 14-event stream: always-full vs planned",
+  "x_label": "zone (record count)",
+  "y_label": "Quicksilver keys compared and written",
+  "categories": [
+    "small.example\n2,000",
+    "mid.example\n200,000",
+    "huge.example\n20,000,000"
+  ],
+  "series": [
+    {
+      "name": "always full build",
+      "y": [
+        8000,
+        1000000,
+        100000000
+      ]
+    },
+    {
+      "name": "planned (targeted)",
+      "y": [
+        4005,
+        200006,
+        6
+      ]
+    }
+  ],
+  "log_y": true,
+  "annotate": [
+    {
+      "x": 2,
+      "y": 6,
+      "text": "6 keys: no escalation\non a 20M-record zone"
+    }
+  ]
+}

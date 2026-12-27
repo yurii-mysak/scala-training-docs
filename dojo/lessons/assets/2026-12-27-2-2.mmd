@@ -1,0 +1,11 @@
+flowchart TD
+  E["event arrives"] --> Q1{"does the event name the changed records?"}
+  Q1 -- yes --> Q2{"can it also move a shared metadata key?"}
+  Q1 -- no --> Q3{"is the reason known and bounded?"}
+  Q2 -- no --> R1["resources only"]
+  Q2 -- yes --> R2["resources and metadata"]
+  Q3 -- "universal SSL" --> R3["apex and metadata"]
+  Q3 -- "zone deleted" --> R4["purge"]
+  Q3 -- "unknown / timestamp only" --> R5["full zone"]
+  R5 --> Q4{"is the zone over the full-build ceiling?"}
+  Q4 -- yes --> R6["hold: rebuild names by hand"]

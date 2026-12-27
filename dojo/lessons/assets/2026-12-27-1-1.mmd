@@ -1,0 +1,9 @@
+flowchart TD
+  APP["Scala service resolves api.example.com"] --> JVM
+  JVM["JVM address cache - networkaddress.cache.ttl, 30s by default"] -->|"miss"| STUB
+  STUB["OS stub resolver - getaddrinfo, /etc/resolv.conf"] -->|"UDP or TCP 53, or DoT 853, or DoH 443"| RR
+  RR["recursive resolver 1.1.1.1 - one cache entry per record"] -->|"hit: A 203.0.113.10, ttl left 263s"| STUB
+  RR -->|"miss: who serves .com?"| ROOT
+  ROOT["root servers - referral: NS for com, ttl 518400s"] --> TLD
+  TLD["com servers - referral: NS for example.com, ttl 172800s"] --> AUTH
+  AUTH["example.com authoritative - A api.example.com 203.0.113.10, ttl 300s"] --> RR

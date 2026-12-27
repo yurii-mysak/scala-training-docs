@@ -1,0 +1,13 @@
+{
+  "type": "line",
+  "title": "One hour, 600 services: the record TTL alone sets the upstream query rate",
+  "x_label": "record TTL on the A record (seconds, log scale)",
+  "y_label": "queries per hour (log scale)",
+  "series": [
+    {"name": "client lookups reaching the resolver", "x": [30, 60, 300, 900, 3600, 86400], "y": [189123, 189123, 189123, 189123, 189123, 189123], "style": "line"},
+    {"name": "resolver queries to the authoritative", "x": [30, 60, 300, 900, 3600, 86400], "y": [120, 60, 12, 4, 1, 1], "style": "line"}
+  ],
+  "annotate": [{"x": 86400, "y": 1, "text": "TTL 1 day: 1 query/h"}],
+  "log_x": true,
+  "log_y": true
+}

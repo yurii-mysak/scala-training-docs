@@ -1,0 +1,6 @@
+flowchart TD
+    T["Base table of car-wash transactions, partition key site_id, sort key txn_ts"] --> L["Local secondary index: same site_id, sort key amount"]
+    T --> G["Global secondary index: partition key customer_id, sort key txn_ts"]
+    L --> LN["Stays inside the site_id partition, so a strongly consistent read is possible"]
+    G --> GN["Own partition space, updated asynchronously, eventually consistent"]
+    G --> GP["Only the projected attributes are readable, with no fetch back to the base table"]

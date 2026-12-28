@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Tuning on recall instead of quality doubles the work: 2,997 vs 1,492 vectors scored",
+  "x_label": "nprobe (IVF partitions probed, of 32)",
+  "y_label": "vectors scored per query (mean)",
+  "categories": ["1", "2", "3", "4", "6", "8", "12", "16", "24", "32"],
+  "series": [
+    {"name": "vectors scored per query", "x": [1, 2, 3, 4, 6, 8, 12, 16, 24, 32],
+     "y": [124.9, 248.3, 375.9, 498.0, 744.5, 994.3, 1492.1, 1993.1, 2996.7, 4000.0]}
+  ],
+  "value_fmt": "%.0f"
+}

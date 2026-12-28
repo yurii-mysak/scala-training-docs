@@ -1,0 +1,9 @@
+flowchart TD
+  C["corpus embeddings"] --> IX["build index (IVF lists / HNSW graph)"]
+  IX --> SW["sweep the knob on DEV queries"]
+  EX["exact search on DEV queries"] --> Q["quality bar: f = 0.99 of exact MRR@10 / nDCG@10"]
+  SW --> Q
+  Q --> FR["freeze the fastest config that clears the bar"]
+  FR --> HO["run HELD-OUT queries once"]
+  HO --> V1["verdict 1: is it faster?"]
+  HO --> V2["verdict 2: is quality still non-inferior?"]

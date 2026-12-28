@@ -1,0 +1,14 @@
+flowchart TD
+    subgraph DOC["Document-partitioned, local: the index lives with the cars"]
+      Q1["Read colour = red"] --> D0["Partition 0 index: red to 191, black to 450"]
+      Q1 --> D1["Partition 1 index: red to 768, silver to 901"]
+      D0 --> DG["Gather 191 and 768, after waiting for the slower partition"]
+      D1 --> DG
+    end
+    subgraph TERM["Term-partitioned, global: the index is partitioned by the colour"]
+      W["Write car 768, colour red"] --> TB["Base partition 1 stores the car"]
+      W --> T0["Index partition for terms a to r: red to 191 and 768"]
+      Q2["Read colour = red"] --> T0
+      T0 --> TG["One index partition answers the whole query"]
+    end
+    DOC ~~~ TERM

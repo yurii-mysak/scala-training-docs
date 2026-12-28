@@ -1,0 +1,8 @@
+flowchart TD
+    W["Write for key 2026-12-28T09:14"] --> R{"Partitioning scheme"}
+    R -->|"key range"| KR["Boundaries are value ranges: P2 owns all of 2026-12-28"]
+    R -->|"hash of key"| HH["hash of key, taken modulo the partition count"]
+    KR --> KRP["Every write of today lands on P2, while P0, P1 and P3 idle"]
+    KR --> KRS["Scan 08:00 to 10:00 reads one partition, sequentially"]
+    HH --> HHP["Writes spread evenly over P0 to P3"]
+    HH --> HHS["Scan 08:00 to 10:00 must ask all four partitions"]

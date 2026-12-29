@@ -1,0 +1,8 @@
+{
+  "type": "bar",
+  "title": "The overflow bug only shows up above size 50 (200 cases per band)",
+  "x_label": "size band given to the generator",
+  "y_label": "falsifying cases found",
+  "categories": ["1-10","11-20","21-30","31-40","41-50","51-60","61-70","71-80","81-90","91-100"],
+  "series": [{"name": "falsified of 200", "y": [0,0,0,0,0,5,22,44,53,82]}]
+}

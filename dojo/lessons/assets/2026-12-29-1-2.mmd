@@ -1,0 +1,7 @@
+flowchart TD
+  ST["State[S, A] = S => (A, S), chapter 6"] --> GEN["Gen[+A] = State[RNG, A]"]
+  GEN --> PRIM["primitives: unit, boolean, choose, double"]
+  GEN --> COMB["combinators inherited from State: map, map2, flatMap"]
+  COMB --> LN["listOfN(n: Int, g) = State.sequence(List.fill(n)(g))"]
+  COMB --> LD["listOfN(size: Gen[Int], g) = size.flatMap(n => listOfN(n, g))"]
+  COMB --> PR["** : Gen[A] and Gen[B] combined with map2 into Gen[(A, B)]"]

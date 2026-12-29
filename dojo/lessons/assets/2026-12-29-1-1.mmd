@@ -1,0 +1,7 @@
+flowchart TD
+  S["RNG seed, e.g. Simple(42)"] --> G["Gen[A], which is State[RNG, A]"]
+  G --> L["an endless LazyList of A, each draw returning the next RNG"]
+  L --> T["take n test cases, paired with their index i"]
+  T --> P["the predicate f: A => Boolean"]
+  P -->|"all n cases true"| OK["Result.Passed"]
+  P -->|"first false, or an exception"| NO["Result.Falsified(failure, successes = i)"]

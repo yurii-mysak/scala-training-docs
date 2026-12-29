@@ -1,0 +1,47 @@
+{
+  "type": "line",
+  "title": "Pure Gen replays the recorded failure; mutable Gen does not",
+  "x_label": "k = extra draws taken from the shared source before the run",
+  "y_label": "hi of the replayed counterexample",
+  "series": [
+    {
+      "name": "pure Gen \u2014 replay from the recorded seed",
+      "x": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "y": [
+        1124645964,
+        1124645964,
+        1124645964,
+        1124645964,
+        1124645964,
+        1124645964
+      ]
+    },
+    {
+      "name": "mutable Gen \u2014 replay from (seed, case index)",
+      "x": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "y": [
+        1137609518,
+        1069636426,
+        671010111,
+        848693492,
+        1041666848,
+        1041666848
+      ],
+      "style": "dashed"
+    }
+  ]
+}

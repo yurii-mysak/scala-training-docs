@@ -1,0 +1,7 @@
+flowchart TD
+  S["pure: seed s0, a Long you can print"] --> S1["case 1 -> value, s1"]
+  S1 --> S2["case 2 -> value, s2"]
+  S2 --> HP["handle = the failing case's own seed"]
+  M["mutable: new Random(42), state hidden"] --> M1["case 1 consumes draws"]
+  M1 --> M2["case 2 consumes draws"]
+  M2 --> HM["handle = starting seed plus case index"]

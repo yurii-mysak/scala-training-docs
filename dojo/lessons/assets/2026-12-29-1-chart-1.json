@@ -1,0 +1,11 @@
+{
+  "type": "heatmap",
+  "title": "Passing cases before each property falsified each sum (100 = never falsified)",
+  "x_label": "property from Exercise 8.1",
+  "y_label": "implementation of sum",
+  "matrix": [[100, 100, 100, 100], [0, 0, 100, 0], [100, 2, 100, 1], [100, 6, 0, 2]],
+  "row_labels": ["correct", "dropsFirst", "sumsDistinct", "emptyIsOne"],
+  "col_labels": ["reversal", "identical", "empty", "additive"],
+  "cmap": "Blues",
+  "value_fmt": "{:g}"
+}

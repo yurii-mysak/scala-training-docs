@@ -1,0 +1,5 @@
+flowchart TD
+  F["your predicate: (Int, Int) => Boolean"] -->|"Testable"| P["Prop"]
+  A["Arbitrary[A] holds one Gen[A]"] -->|"supplies inputs"| P
+  P --> D["driver: run at size = 0 .. 100"]
+  D --> R["Result: success, or a counterexample"]

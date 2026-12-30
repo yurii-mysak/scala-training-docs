@@ -1,0 +1,10 @@
+flowchart TD
+  TAL["TAL file shipped with the validator: a URL plus the TA public key hash"]
+  TA["RIPE NCC trust anchor certificate, self-signed, covers all RIPE address space"]
+  CA["Member CA certificates: one delegated slice of address space each"]
+  ROA["ROAs: signed 'prefix, maxLength, origin ASN' statements"]
+  RP["Relying party: fetch everything, verify every signature up to the TA"]
+  VRP["VRP table: prefix, maxLength, ASN — flat, unsigned, cacheable"]
+  RTR["RTR session to the router, RFC 8210"]
+  BGP["Per-announcement ROV state, then local policy"]
+  TAL --> TA --> CA --> ROA --> RP --> VRP --> RTR --> BGP

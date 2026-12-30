@@ -1,0 +1,6 @@
+flowchart TD
+  A["token id 3, the word 'king'"] --> B["one-hot vector, length V"]
+  B --> C["multiply by E, shape V x D"]
+  A --> E["index_select on E, the implementation"]
+  C --> D["row E[3]: D learned numbers"]
+  E --> D

@@ -1,0 +1,12 @@
+flowchart TD
+  A["BGP announcement: prefix plus origin AS"] --> C{"Any VRP covers the prefix?"}
+  C -- no --> NF["NotFound"]
+  C -- yes --> M{"Does a covering VRP match on maxLength and origin ASN?"}
+  M -- yes --> V["Valid"]
+  M -- no --> I["Invalid"]
+  NF --> P{"Local policy"}
+  V --> P
+  I --> P
+  P -- "fail open" --> ACC["Accept Valid and NotFound into the RIB"]
+  P -- "fail open" --> REJ["Reject Invalid"]
+  P -- "fail closed" --> STR["Accept only Valid; NotFound is dropped too"]

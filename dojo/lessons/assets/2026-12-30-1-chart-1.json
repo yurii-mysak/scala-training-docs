@@ -1,0 +1,12 @@
+{
+  "type": "line",
+  "title": "Skip-gram with negative sampling: mean loss per pair falls 4.16 -> 1.53, then plateaus",
+  "x_label": "epoch",
+  "y_label": "mean negative log-likelihood per (centre, context) pair",
+  "series": [
+    {"name": "toy corpus, 688 pairs, D = 16, 5 negatives",
+     "x": [1, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+     "y": [4.1579, 2.5103, 1.8311, 1.5785, 1.5428, 1.5412, 1.5417, 1.5439, 1.4958, 1.5401, 1.5332]}
+  ],
+  "annotate": [{"x": 40, "y": 1.5428, "text": "clusters already formed"}]
+}

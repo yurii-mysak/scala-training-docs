@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "With the trust anchor gone, every state collapses into NotFound",
+  "x_label": "RFC 6811 validation state of the 12 lab announcements",
+  "y_label": "announcements",
+  "categories": ["Valid", "Invalid", "NotFound"],
+  "series": [
+    {"name": "normal (4 VRPs loaded)", "y": [4, 6, 2]},
+    {"name": "TA outage (0 VRPs loaded)", "y": [0, 0, 12]}
+  ]
+}

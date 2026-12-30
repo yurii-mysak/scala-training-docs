@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Fail-open gains 6 routes in the outage; fail-closed loses all 12",
+  "x_label": "ROV policy / trust anchor state",
+  "y_label": "announcements",
+  "categories": ["open / normal", "open / outage", "closed / normal", "closed / outage"],
+  "series": [
+    {"name": "accepted into the RIB", "y": [6, 12, 4, 0]},
+    {"name": "rejected", "y": [6, 0, 8, 12]}
+  ]
+}

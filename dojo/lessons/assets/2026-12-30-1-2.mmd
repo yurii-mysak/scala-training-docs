@@ -1,0 +1,16 @@
+flowchart TD
+  subgraph CBOW["CBOW: context predicts the word"]
+    c1["w(t-2)"] --> S["SUM: average of the context rows"]
+    c2["w(t-1)"] --> S
+    c3["w(t+1)"] --> S
+    c4["w(t+2)"] --> S
+    S --> O["softmax over V, predict w(t)"]
+  end
+  subgraph SG["Skip-gram: the word predicts its context"]
+    W["w(t)"] --> P["its row of E, D numbers"]
+    P --> p1["predict w(t-2)"]
+    P --> p2["predict w(t-1)"]
+    P --> p3["predict w(t+1)"]
+    P --> p4["predict w(t+2)"]
+  end
+  CBOW ~~~ SG

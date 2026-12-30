@@ -226,3 +226,5 @@
 {"ts": "2026-12-29T06:53:39Z", "event": "sent", "lesson": "2026-12-29-1", "by": "job", "note": "core · fp-scala-12"}
 {"ts": "2026-12-29T07:08:10Z", "event": "sent", "lesson": "2026-12-29-2", "by": "job", "note": "fresh · fp-scala"}
 {"ts": "2026-12-29T07:28:28Z", "event": "sent", "lesson": null, "by": "job", "note": "day 68: 2026-12-29-1, 2026-12-29-2"}
+{"ts": "2026-12-30T07:01:01Z", "event": "sent", "lesson": "2026-12-30-1", "by": "job", "note": "core · ai-ml-20"}
+{"ts": "2026-12-30T07:01:05Z", "event": "sent", "lesson": "2026-12-30-2", "by": "job", "note": "fresh · networking"}

@@ -1,0 +1,8 @@
+flowchart TD
+  Q1{"Do you already know the steps and the shape of the result?"}
+  Q1 -- yes --> AUT["AUTOMATION: name the steps, check the diff"]
+  Q1 -- no --> Q2{"Does your own understanding have to change by the end?"}
+  Q2 -- yes --> AUG["AUGMENTATION: stay in the loop, ask for the case against"]
+  Q2 -- no --> Q3{"Will this run again, without you, many times?"}
+  Q3 -- no --> AUG
+  Q3 -- yes --> AGY["AGENCY: encode goal, knowledge, tools, limits - then read the trail"]

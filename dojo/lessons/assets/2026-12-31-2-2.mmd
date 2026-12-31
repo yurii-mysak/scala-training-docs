@@ -1,0 +1,9 @@
+flowchart TD
+  U["live user traffic"] --> M["Muttley: the service-mesh load balancer"]
+  M -->|"concentrated share"| P["serving instances"]
+  M -->|"share reduced to zero"| I["drained instances"]
+  ML["Muttloader: traffic shifter and PID controller"] -->|"traffic adjustment %"| M
+  EV["Eligibility Validator"] -->|"go / no-go, before the test"| ML
+  P -->|"CPU, latency and error-rate signals"| HM["health monitor subcomponents"]
+  HM -->|"stop the test"| ML
+  ML -->|"measured capacity per service"| AS["autoscaler: smaller buffers"]

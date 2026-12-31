@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Your role shrinks from specifying steps to configuring setup",
+  "x_label": "interaction mode",
+  "y_label": "mean score across the inventory (0 = none, 5 = fully)",
+  "categories": ["automation", "augmentation", "agency"],
+  "series": [
+    {"name": "steps you specified", "y": [4.33, 2.00, 0.67]},
+    {"name": "standing setup it leans on", "y": [1.67, 1.25, 4.33]}
+  ]
+}

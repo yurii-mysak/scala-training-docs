@@ -1,0 +1,9 @@
+{
+  "type": "bar",
+  "title": "At half the fleet, only trip-pricing stays under the 75% target",
+  "x_label": "service",
+  "y_label": "CPU at half the fleet, percent",
+  "categories": ["trip-pricing", "checkout", "driver-location"],
+  "series": [{"name": "CPU after a region loss", "y": [71.6, 80.4, 100.0]}],
+  "hline": {"y": 75.0, "label": "load target 75%"}
+}

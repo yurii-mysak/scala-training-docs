@@ -1,0 +1,20 @@
+flowchart TD
+  subgraph A["AUTOMATION - the AI executes a task you specified"]
+    A1["you: specify every step, the files, the constraints"]
+    A2["AI: executes - no judgement was asked for"]
+    A3["your example: scalafmt and the 17 unused warnings"]
+    A1 --> A2 --> A3
+  end
+  subgraph B["AUGMENTATION - thinking and execution partners"]
+    B1["you: bring the problem, push back, change your mind"]
+    B2["AI: proposes, objects, drafts - the work is joint"]
+    B3["your example: co-writing the subscription spec"]
+    B1 --> B2 --> B3
+  end
+  subgraph C["AGENCY - the AI acts independently on your behalf"]
+    C1["you: set the goal, the knowledge, the tools, the limits"]
+    C2["AI: plans and acts alone inside them"]
+    C3["your example: the nightly PR triage agent"]
+    C1 --> C2 --> C3
+  end
+  A --> B --> C

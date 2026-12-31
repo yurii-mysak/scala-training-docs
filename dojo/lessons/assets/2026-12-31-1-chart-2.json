@@ -1,0 +1,10 @@
+{
+  "type": "hbar",
+  "title": "Four augmentation sessions eat 495 of 570 minutes of your attention",
+  "x_label": "minutes of your attention",
+  "y_label": "interaction",
+  "categories": ["mcp-server", "spec-carwash", "offline-sync", "grad-descent", "sql-migration", "dojo-daily", "release-note", "fpl-agent", "pr-triage", "lint-fix"],
+  "series": [
+    {"name": "minutes", "y": [210, 150, 75, 60, 25, 15, 12, 10, 9, 4]}
+  ]
+}

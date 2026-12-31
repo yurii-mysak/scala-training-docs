@@ -1,0 +1,11 @@
+flowchart TD
+  A["operator input: a service and a load target (CPU %)"] --> B
+  B["Eligibility Validator: capacity and traffic stability"] -->|"not eligible"| X["no test runs"]
+  B -->|"eligible"| C["traffic shifter: Muttley routes live traffic onto fewer instances"]
+  C --> D["measure CPU on the serving instances"]
+  D --> E["PID controller: error = target - measured"]
+  E -->|"traffic adjustment %"| C
+  D --> F["health monitor: hundreds of signals"]
+  F -->|"a signal breaches"| G["stop the test, restore traffic"]
+  F -->|"all clear"| H["hold the target load for the set duration"]
+  H --> C

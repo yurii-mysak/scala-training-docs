@@ -1018,5 +1018,21 @@
   "2026-12-31-2-chart-2.png": {
     "url": "/_blob/202f6730b08072460f76df49bd5df583",
     "sha256": "570ec48193ef1684706824d04bccb5ff51d7ee9fe8f05351d8e0d11c2a74a0e2"
+  },
+  "2027-01-01-1-chart-1.png": {
+    "url": "/_blob/02e9586532ab5334566b22776b4518b2",
+    "sha256": "a2dc412a8cebafadccedf6c16fc7a150d54937474954e18738e5a3f3b44cd864"
+  },
+  "2027-01-01-1-chart-2.png": {
+    "url": "/_blob/3b4c6f7ccc759c63b361dd13c1ca151d",
+    "sha256": "73858a554775329d7924c0d665aae8c096d9ecdcaff3683bf3c938d15bd83809"
+  },
+  "2027-01-01-2-chart-1.png": {
+    "url": "/_blob/a35db582744136ddb2c5362fe2768b50",
+    "sha256": "12f016a16254799a0010781525794b72014ef415536c3392d7ff4d134ae4022e"
+  },
+  "2027-01-01-2-chart-2.png": {
+    "url": "/_blob/d410abe901ca9fabc8fc0cb7c90fd9c6",
+    "sha256": "2c6a10e9e5cb56792cd87be35ac966ed835e826e5803b3726dcab6f2a2a04077"
   }
 }

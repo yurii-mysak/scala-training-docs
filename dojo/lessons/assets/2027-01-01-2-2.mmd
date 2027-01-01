@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph A["MHA: 4 query heads, 4 cached k/v pairs"]
+    direction LR
+    QA1["Q1"] --> KA1["k1 v1"]
+    QA2["Q2"] --> KA2["k2 v2"]
+    QA3["Q3"] --> KA3["k3 v3"]
+    QA4["Q4"] --> KA4["k4 v4"]
+  end
+  subgraph B["GQA: 4 query heads, 2 cached k/v pairs"]
+    direction LR
+    QB1["Q1"] --> KB1["k1 v1"]
+    QB2["Q2"] --> KB1
+    QB3["Q3"] --> KB2["k2 v2"]
+    QB4["Q4"] --> KB2
+  end
+  subgraph C["MLA: 4 query heads, 1 cached latent vector"]
+    direction LR
+    QC1["Q1"] --> L["c"]
+    QC2["Q2"] --> L
+    QC3["Q3"] --> L
+    QC4["Q4"] --> L
+  end
+  A --> B --> C

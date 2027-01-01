@@ -1,0 +1,15 @@
+{
+  "type": "heatmap",
+  "title": "Causal attention: every row is a distribution over itself and earlier tokens",
+  "x_label": "key (the token being looked at)",
+  "y_label": "query (the token doing the looking)",
+  "matrix": [
+    [1.0000, 0.0000, 0.0000, 0.0000],
+    [0.3942, 0.6058, 0.0000, 0.0000],
+    [0.0464, 0.7116, 0.2420, 0.0000],
+    [0.4408, 0.1217, 0.2211, 0.2164]
+  ],
+  "row_labels": ["1 the", "2 cat", "3 sat", "4 down"],
+  "col_labels": ["1 the", "2 cat", "3 sat", "4 down"],
+  "value_fmt": "{:.4f}"
+}

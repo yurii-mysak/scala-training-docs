@@ -1,0 +1,15 @@
+{
+  "type": "line",
+  "title": "KV cache at 1M tokens: 825 GB with MHA, 52 GB with 16:1 GQA",
+  "x_label": "context length (tokens)",
+  "y_label": "KV cache (GB, decimal)",
+  "log_x": true,
+  "log_y": true,
+  "series": [
+    {"name": "MHA, 32 KV heads", "x": [4096, 32768, 131072, 1048576], "y": [3.22, 25.77, 103.08, 824.63]},
+    {"name": "GQA, 4 KV heads", "x": [4096, 32768, 131072, 1048576], "y": [0.40, 3.22, 12.88, 103.08]},
+    {"name": "GQA, 2 KV heads", "x": [4096, 32768, 131072, 1048576], "y": [0.20, 1.61, 6.44, 51.54]},
+    {"name": "MLA, d_c 512 + 64", "x": [4096, 32768, 131072, 1048576], "y": [0.23, 1.81, 7.25, 57.98]}
+  ],
+  "hline": {"y": 80, "label": "one 80 GB accelerator"}
+}

@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "GQA's cache scales with head count; MLA's does not",
+  "x_label": "what the layer caches per token",
+  "y_label": "KiB cached per token (all layers)",
+  "log_y": true,
+  "categories": ["MHA", "GQA, 8 query heads per KV head", "MLA, d_c 512 + 64"],
+  "series": [
+    {"name": "32 query heads, 48 layers", "y": [768.0, 96.0, 54.0]},
+    {"name": "128 query heads, 60 layers", "y": [3840.0, 480.0, 67.5]}
+  ]
+}

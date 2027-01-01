@@ -1,0 +1,9 @@
+flowchart TD
+  QQ["Q"] --> MM["MatMul"]
+  KK["K"] --> MM
+  MM --> SS["Scale"]
+  SS --> MK["Mask (opt.)"]
+  MK --> SM["SoftMax"]
+  SM --> M2["MatMul"]
+  VV["V"] --> M2
+  M2 --> OUT["attention output"]

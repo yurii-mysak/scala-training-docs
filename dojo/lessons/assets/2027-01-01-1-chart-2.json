@@ -1,0 +1,36 @@
+{
+  "type": "bar",
+  "title": "Without 1/sqrt(d_k) the softmax collapses onto one key as d_k grows",
+  "x_label": "d_k (key dimension)",
+  "y_label": "mean largest attention weight (8 keys, 200 draws)",
+  "categories": [
+    "4",
+    "16",
+    "64",
+    "256"
+  ],
+  "series": [
+    {
+      "name": "raw q.k scores",
+      "y": [
+        0.5325,
+        0.7633,
+        0.8945,
+        0.9515
+      ]
+    },
+    {
+      "name": "scores / sqrt(d_k)",
+      "y": [
+        0.3491,
+        0.3633,
+        0.3591,
+        0.3751
+      ]
+    }
+  ],
+  "hline": {
+    "y": 0.125,
+    "label": "uniform over 8 keys = 0.125"
+  }
+}

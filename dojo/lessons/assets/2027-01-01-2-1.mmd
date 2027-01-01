@@ -1,0 +1,9 @@
+flowchart TD
+  T["Next token arrives at layer L"] --> P["Project it to q, k, v for each head"]
+  P --> AP["Append this token's k and v to this layer's cache"]
+  AP --> C["Cache holds k and v per cached head for every token so far"]
+  C --> S["Score: this one q against every cached k"]
+  S --> SM["Divide by sqrt of d_head, causal mask, softmax"]
+  SM --> O["Output: weighted sum of the cached v vectors"]
+  O --> N["Emit token, repeat: cache is one entry longer"]
+  N --> T

@@ -1,0 +1,10 @@
+flowchart TD
+  Q4["query q4 of token 4, 'down'"]
+  Q4 -- "0.4408" --> T1["key k1, value v1"]
+  Q4 -- "0.1217" --> T2["key k2, value v2"]
+  Q4 -- "0.2211" --> T3["key k3, value v3"]
+  Q4 -- "0.2164" --> T4["key k4, value v4"]
+  T1 --> S["out4 = 0.4408 v1 + 0.1217 v2 + 0.2211 v3 + 0.2164 v4"]
+  T2 --> S
+  T3 --> S
+  T4 --> S

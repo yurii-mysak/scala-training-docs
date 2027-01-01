@@ -1,0 +1,11 @@
+flowchart TD
+  X["X: 4 x 8 token embeddings"] --> Q["Q = X Wq, 4 x 4"]
+  X --> K["K = X Wk, 4 x 4"]
+  X --> V["V = X Wv, 4 x 4"]
+  Q --> S["scores = Q Kt, 4 x 4"]
+  K --> S
+  S --> SC["divide every entry by sqrt of d_k"]
+  SC --> M["causal mask: upper triangle set to minus infinity"]
+  M --> A["row-wise softmax: 4 x 4 weights, each row sums to 1"]
+  A --> O["out = A V, 4 x 4"]
+  V --> O

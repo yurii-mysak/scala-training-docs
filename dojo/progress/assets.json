@@ -1034,5 +1034,17 @@
   "2027-01-01-2-chart-2.png": {
     "url": "/_blob/d410abe901ca9fabc8fc0cb7c90fd9c6",
     "sha256": "2c6a10e9e5cb56792cd87be35ac966ed835e826e5803b3726dcab6f2a2a04077"
+  },
+  "2027-01-02-1-chart-1.png": {
+    "url": "/_blob/d039afe47992d3c560c5927ea51f76c9",
+    "sha256": "610891b85cf9e913f21bed665509c3036da32b17a0189d728524be000f41fbf2"
+  },
+  "2027-01-02-2-chart-1.png": {
+    "url": "/_blob/d334161854ca602b25484898bf9d2e88",
+    "sha256": "bfa6054a8594a52a371d3412f9a508ee28c176c250a9f8cd66a16962048b64d4"
+  },
+  "2027-01-02-2-chart-2.png": {
+    "url": "/_blob/caf7b5163086487fe2d6423511488afd",
+    "sha256": "88e25008967fe0902ca7ecd5019930ba54617020dd95f5c90663ad88890ba685"
   }
 }

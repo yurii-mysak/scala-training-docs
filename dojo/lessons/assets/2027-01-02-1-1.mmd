@@ -1,0 +1,8 @@
+flowchart TD
+    K["100,000 keys, cluster grows from 4 nodes to 5"] --> A["Scheme a: node = hash of key, modulo N"]
+    K --> B["Scheme b: 256 fixed partitions, partition = hash of key, modulo 256"]
+    A --> A1["N goes from 4 to 5, so every key is re-evaluated"]
+    A1 --> A2["80,030 keys change node: four in five cross the network"]
+    B --> B1["Key to partition never changes; only partition to node is rewritten"]
+    B1 --> B2["The new node takes 51 whole partitions, about 13 from each of the four"]
+    B2 --> B3["19,875 keys change node: one in five"]

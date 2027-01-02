@@ -1,0 +1,11 @@
+flowchart TD
+  A["Router binds the Program ID to a replica"] --> B["Colocated deployment?"]
+  B --> C["Yes: that execution replica prefills the missing suffix"]
+  C --> D["The same replica decodes; the KV cache never leaves it"]
+  B --> E["No: the binding names a decode worker D"]
+  E --> F["Is the uncached suffix short?"]
+  F --> G["Short: bypass the prefill workers, prefill the suffix on D"]
+  F --> H["Long: pick a prefill worker P by its prefill progress"]
+  H --> I["Transfer the KV cache from P to D over the network"]
+  G --> J["D decodes"]
+  I --> J

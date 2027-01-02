@@ -1,0 +1,11 @@
+{
+  "type": "bar",
+  "title": "Growing the cluster by one node: hash mod N moves ~4 keys in 5, fixed partitions ~1 in 5",
+  "x_label": "cluster growth (nodes)",
+  "y_label": "% of 100,000 keys that change node",
+  "categories": ["4 to 5", "5 to 6", "6 to 7", "8 to 9"],
+  "series": [
+    {"name": "hash mod N", "y": [80.03, 83.51, 85.58, 88.67]},
+    {"name": "256 fixed partitions", "y": [19.88, 16.46, 13.99, 10.91]}
+  ]
+}

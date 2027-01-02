@@ -1,0 +1,13 @@
+{
+  "type": "bar",
+  "title": "Prefix-only routing skews the work 2.53x across replicas; scoring keeps it at 1.21x",
+  "x_label": "replica",
+  "y_label": "replica compute performed (ms)",
+  "categories": ["replica 0", "replica 1", "replica 2", "replica 3"],
+  "series": [
+    {"name": "round-robin", "y": [5807, 5056, 5685, 6864]},
+    {"name": "longest-prefix only", "y": [2808, 4525, 7113, 5409]},
+    {"name": "prefix + projected load", "y": [5209, 5086, 5698, 4726]}
+  ],
+  "value_fmt": "%d"
+}

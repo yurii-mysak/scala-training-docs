@@ -1,0 +1,8 @@
+flowchart TD
+    C["Client read of key user-000002"] --> R1["1. Any node, round robin: Cassandra and Riak gossip the map between nodes"]
+    C --> R2["2. Routing tier: MongoDB mongos or a partition aware load balancer"]
+    C --> R3["3. Partition aware client: holds the map and connects to the owner"]
+    R1 --> FWD["A node that does not own partition 85 forwards the request and relays the reply"]
+    R2 --> ZK["ZooKeeper holds the authoritative partition to node map"]
+    R3 --> ZK
+    ZK --> SUB["Nodes register on start; routers and clients subscribe and are notified on change"]

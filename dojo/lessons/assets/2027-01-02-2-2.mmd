@@ -1,0 +1,9 @@
+flowchart TD
+  R["Turn arrives carrying a Program ID"] --> T["Tokenizer cache: L0 exact, L1 longest verified prefix"]
+  T --> A["Admission: KV capacity now, plus headroom for context growth"]
+  A --> B["Binding: has this Program ID been placed before?"]
+  B --> S["Score every replica: projected load after placement"]
+  P["Per-replica prefix index, rebuilt from worker KV events over ZeroMQ"] --> S
+  S --> C["Place on the lowest score, refresh the Program ID binding"]
+  C --> W["Worker prefills the missing suffix, decodes, emits KV events"]
+  W --> P

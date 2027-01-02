@@ -1,0 +1,7 @@
+flowchart TD
+    K2["Key user-000002"] --> H["hash of key, modulo 256"]
+    H --> P85["Partition 85, fixed for the life of the cluster"]
+    P85 --> M["Partition map, the only thing rebalancing edits"]
+    M --> N4["With 4 nodes: partition 85 belongs to node 1"]
+    M --> N5["With 5 nodes: partition 85 belongs to node 4"]
+    N5 --> MV["Only the partitions that changed hands move any data"]

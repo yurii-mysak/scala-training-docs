@@ -1,0 +1,8 @@
+flowchart TD
+  CL["Client request: a key k, or an agent's next turn"] --> RT["Routing tier / inference router"]
+  RT --> M["Map: which node holds which partition"]
+  M --> N1["Replica 1"]
+  M --> N2["Replica 2"]
+  M --> N3["Replica 3"]
+  ZK["Data system: ZooKeeper holds the map, changes only on rebalancing"] -.-> M
+  EV["LLM serving: workers emit KV cache events, map changes every second"] -.-> M

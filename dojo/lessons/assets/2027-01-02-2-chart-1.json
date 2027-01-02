@@ -1,0 +1,12 @@
+{
+  "type": "bar",
+  "title": "Scoring prefix against load gives up reuse and still wins on TTFT",
+  "x_label": "routing policy (simulation, seed 42)",
+  "y_label": "ktokens re-prefilled  /  mean TTFT proxy in ms",
+  "categories": ["round-robin", "longest-prefix only", "prefix + projected load"],
+  "series": [
+    {"name": "re-prefilled prompt tokens (thousands)", "y": [144.3, 73.2, 90.4]},
+    {"name": "mean TTFT proxy (ms)", "y": [247.7, 221.3, 169.1]}
+  ],
+  "value_fmt": "%.1f"
+}
